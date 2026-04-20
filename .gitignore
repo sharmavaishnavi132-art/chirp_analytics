@@ -1,2 +1,4 @@
-/songs
+bird_classification-main/songs
+bird_classification-main/tmp
 bird_classifier_model.pkl
+/tmp

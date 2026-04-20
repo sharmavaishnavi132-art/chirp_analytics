@@ -1,0 +1,28 @@
+[2026-04-17 15:16:31] Starting imports...
+[2026-04-17 15:16:32] numpy imported
+[2026-04-17 15:16:33] pandas imported
+[2026-04-17 15:16:33] librosa.feature imported
+[2026-04-17 15:16:33] soundfile imported
+[2026-04-17 15:16:33] pickle imported
+[2026-04-17 15:16:33] Starting sklearn import...
+[2026-04-17 15:16:35] sklearn.naive_bayes imported
+[2026-04-17 15:18:25] Starting imports...
+[2026-04-17 15:18:26] numpy imported
+[2026-04-17 15:18:27] pandas imported
+[2026-04-17 15:18:27] librosa.feature imported
+[2026-04-17 15:18:27] soundfile imported
+[2026-04-17 15:18:27] pickle imported
+[2026-04-17 15:18:27] Starting sklearn import...
+[2026-04-17 15:18:29] sklearn.naive_bayes imported
+[2026-04-17 15:18:29] Starting audio load: songs/xc132608.flac
+[2026-04-17 15:18:41] CRITICAL ERROR during librosa.load: [Errno 2] No such file or directory: 'songs/xc132608.flac'
+[2026-04-17 15:19:18] Starting imports...
+[2026-04-17 15:19:19] numpy imported
+[2026-04-17 15:19:20] pandas imported
+[2026-04-17 15:19:20] librosa.feature imported
+[2026-04-17 15:19:20] soundfile imported
+[2026-04-17 15:19:20] pickle imported
+[2026-04-17 15:19:20] Starting sklearn import...
+[2026-04-17 15:19:22] sklearn.naive_bayes imported
+[2026-04-17 15:19:22] Starting audio load: songs/xc132608.flac
+[2026-04-17 15:19:54] Audio loaded successfully: 850176 samples at 22050 Hz
