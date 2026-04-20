@@ -1,12 +1,14 @@
 # Import required libraries
 from flask import Flask , render_template , url_for , request , redirect, flash, session
 from flask_sqlalchemy import SQLAlchemy
+from  datetime import datetime
 from werkzeug.security import generate_password_hash , check_password_hash
 from werkzeug.utils import secure_filename
 from functools import wraps
 import os
 import pickle
 import sys
+
 
 # Add the main project folder to path (so we can import prediction file)
 sys.path.append(os.path.join(os.getcwd(), 'bird_classification-main'))
@@ -48,6 +50,16 @@ class User(db.Model):
     email = db.Column(db.String(50), unique=True)
     password = db.Column(db.String(100))
 
+class Classification(db.Model):
+    id = db.Column(db.Integer, primary_key=True)
+    user_id = db.Column(db.Integer, db.ForeignKey('user.id'), nullable=False)
+    filename = db.Column(db.String(100), nullable=False)
+    predicted_species = db.Column(db.String(100), nullable=False)
+    confidence = db.Column(db.Float, nullable=False)
+    timestamp = db.Column(db.DateTime, default=datetime.utcnow)
+    
+    user = db.relationship('User', backref=db.backref('classifications', lazy=True))
+
 # Create database tables
 with app.app_context():
     db.create_all()
@@ -83,7 +95,9 @@ def login():
             session['user_name'] = user.name
             flash('Signin successful', 'success')
             return redirect(url_for('home'))
-
+        else:
+            flash('Invalid email or password', 'error')
+            return redirect(url_for('login'))
     return render_template('login.html')
 
 # Register route
@@ -159,9 +173,9 @@ def uploaded_file(filename):
     return send_from_directory(app.config['UPLOAD_FOLDER'], filename)
 
 # Bird classification route (main feature)
-@app.route('/dashboard', methods=['GET', 'POST'])
+@app.route('/classification', methods=['GET', 'POST'])
 @login_required
-def dashboard():
+def classification():
     results = None
 
     if request.method == 'POST':
@@ -208,13 +222,33 @@ def dashboard():
                         reverse=True
                     )[:5]
                 }
+                # Save to database
+                try:
+                    user_id = session.get('user_id')
+                    if user_id:
+                        new_classification = Classification(
+                            user_id=user_id,
+                            filename=filename,
+                            predicted_species=results['predicted_species'],
+                            confidence=results['confidence']
+                        )
+                        db.session.add(new_classification)
+                        db.session.commit()
+                        log_debug(f"SUCCESS: Saved classification to DB for user {user_id}: {filename}")
+                    else:
+                        log_debug("WARNING: No user_id in session, skipping DB save")
+                except Exception as db_e:
+                    log_debug(f"DATABASE ERROR: {str(db_e)}")
+                    db.session.rollback()
+
 
                 flash('Analysis complete!', 'success')
 
             except Exception as e:
                 flash(f'Error analyzing audio: {str(e)}', 'error')
 
-    return render_template('dashboard.html', results=results)
+    return render_template('classification.html', results=results)
+
 @app.route('/about')
 def about():
     return render_template('about.html')
@@ -224,7 +258,28 @@ def contact():
 @app.route('/birds')
 def birds():
     return render_template('birds.html')
-
+@app.route('/dashboard')
+@login_required
+def dashboard():
+    # Get all classifications for the current user
+    user_classifications = Classification.query.filter_by(user_id=session['user_id']).order_by(Classification.timestamp.desc()).all()
+    
+    # Calculate some stats
+    total_count = len(user_classifications)
+    unique_species = len(set(c.predicted_species for c in user_classifications))
+    avg_confidence = sum(c.confidence for c in user_classifications) / total_count if total_count > 0 else 0
+    
+    # Get species distribution for chart
+    species_counts = {}
+    for c in user_classifications:
+        species_counts[c.predicted_species] = species_counts.get(c.predicted_species, 0) + 1
+    
+    return render_template('dashboard.html', 
+                           classifications=user_classifications,
+                           total_count=total_count,
+                           unique_species=unique_species,
+                           avg_confidence=round(avg_confidence, 1),
+                           species_counts=species_counts)
 # Run app
 if __name__ == '__main__':
     app.run(debug=True, port=5000)

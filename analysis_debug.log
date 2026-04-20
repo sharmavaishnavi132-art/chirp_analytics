@@ -1,152 +1,1330 @@
-[2026-04-17 15:20:42] Starting imports...
-[2026-04-17 15:20:42] numpy imported
-[2026-04-17 15:20:43] pandas imported
-[2026-04-17 15:20:43] librosa.feature imported
-[2026-04-17 15:20:43] soundfile imported
-[2026-04-17 15:20:43] pickle imported
-[2026-04-17 15:20:43] Starting sklearn import...
-[2026-04-17 15:20:45] sklearn.naive_bayes imported
-[2026-04-17 15:20:47] Starting imports...
-[2026-04-17 15:20:47] numpy imported
-[2026-04-17 15:20:48] pandas imported
-[2026-04-17 15:20:48] librosa.feature imported
-[2026-04-17 15:20:48] soundfile imported
-[2026-04-17 15:20:48] pickle imported
-[2026-04-17 15:20:48] Starting sklearn import...
-[2026-04-17 15:20:50] sklearn.naive_bayes imported
-[2026-04-17 15:21:13] Starting imports...
-[2026-04-17 15:21:13] numpy imported
-[2026-04-17 15:21:14] pandas imported
-[2026-04-17 15:21:14] librosa.feature imported
-[2026-04-17 15:21:14] soundfile imported
-[2026-04-17 15:21:14] pickle imported
-[2026-04-17 15:21:14] Starting sklearn import...
-[2026-04-17 15:21:16] sklearn.naive_bayes imported
-[2026-04-17 15:22:04] Starting imports...
-[2026-04-17 15:22:04] numpy imported
-[2026-04-17 15:22:05] pandas imported
-[2026-04-17 15:22:05] librosa.feature imported
-[2026-04-17 15:22:05] soundfile imported
-[2026-04-17 15:22:05] pickle imported
-[2026-04-17 15:22:05] Starting sklearn import...
-[2026-04-17 15:22:07] sklearn.naive_bayes imported
-[2026-04-17 15:22:10] Starting imports...
-[2026-04-17 15:22:11] numpy imported
-[2026-04-17 15:22:12] pandas imported
-[2026-04-17 15:22:12] librosa.feature imported
-[2026-04-17 15:22:12] soundfile imported
-[2026-04-17 15:22:12] pickle imported
-[2026-04-17 15:22:12] Starting sklearn import...
-[2026-04-17 15:22:14] sklearn.naive_bayes imported
-[2026-04-17 15:22:18] Starting imports...
-[2026-04-17 15:22:18] numpy imported
-[2026-04-17 15:22:19] pandas imported
-[2026-04-17 15:22:19] librosa.feature imported
-[2026-04-17 15:22:19] soundfile imported
-[2026-04-17 15:22:19] pickle imported
-[2026-04-17 15:22:19] Starting sklearn import...
-[2026-04-17 15:22:21] sklearn.naive_bayes imported
-[2026-04-17 15:22:27] Starting imports...
-[2026-04-17 15:22:27] numpy imported
-[2026-04-17 15:22:28] pandas imported
-[2026-04-17 15:22:28] librosa.feature imported
-[2026-04-17 15:22:28] soundfile imported
-[2026-04-17 15:22:28] pickle imported
-[2026-04-17 15:22:28] Starting sklearn import...
-[2026-04-17 15:22:30] sklearn.naive_bayes imported
-[2026-04-17 15:23:04] Starting imports...
-[2026-04-17 15:23:04] numpy imported
-[2026-04-17 15:23:05] pandas imported
-[2026-04-17 15:23:05] librosa.feature imported
-[2026-04-17 15:23:05] soundfile imported
-[2026-04-17 15:23:05] pickle imported
-[2026-04-17 15:23:05] Starting sklearn import...
-[2026-04-17 15:23:07] sklearn.naive_bayes imported
-[2026-04-17 15:23:08] Starting imports...
-[2026-04-17 15:23:08] numpy imported
-[2026-04-17 15:23:09] pandas imported
-[2026-04-17 15:23:09] librosa.feature imported
-[2026-04-17 15:23:09] soundfile imported
-[2026-04-17 15:23:09] pickle imported
-[2026-04-17 15:23:09] Starting sklearn import...
-[2026-04-17 15:23:11] sklearn.naive_bayes imported
-[2026-04-18 14:58:11] Starting imports...
-[2026-04-18 14:58:11] numpy imported
-[2026-04-18 14:58:13] pandas imported
-[2026-04-18 14:58:13] librosa.feature imported
-[2026-04-18 14:58:13] soundfile imported
-[2026-04-18 14:58:13] pickle imported
-[2026-04-18 14:58:13] Starting sklearn import...
-[2026-04-18 14:58:16] sklearn.naive_bayes imported
-[2026-04-18 14:58:17] Starting imports...
-[2026-04-18 14:58:18] numpy imported
-[2026-04-18 14:58:19] pandas imported
-[2026-04-18 14:58:19] librosa.feature imported
-[2026-04-18 14:58:19] soundfile imported
-[2026-04-18 14:58:19] pickle imported
-[2026-04-18 14:58:19] Starting sklearn import...
-[2026-04-18 14:58:21] sklearn.naive_bayes imported
-[2026-04-18 15:00:08] Starting imports...
-[2026-04-18 15:00:08] numpy imported
-[2026-04-18 15:00:09] pandas imported
-[2026-04-18 15:00:09] librosa.feature imported
-[2026-04-18 15:00:09] soundfile imported
-[2026-04-18 15:00:09] pickle imported
-[2026-04-18 15:00:09] Starting sklearn import...
-[2026-04-18 15:00:12] sklearn.naive_bayes imported
-[2026-04-18 15:00:19] Starting imports...
-[2026-04-18 15:00:19] numpy imported
-[2026-04-18 15:00:20] pandas imported
-[2026-04-18 15:00:20] librosa.feature imported
-[2026-04-18 15:00:20] soundfile imported
-[2026-04-18 15:00:20] pickle imported
-[2026-04-18 15:00:20] Starting sklearn import...
-[2026-04-18 15:00:22] sklearn.naive_bayes imported
-[2026-04-18 15:09:21] Starting imports...
-[2026-04-18 15:09:21] numpy imported
-[2026-04-18 15:09:22] pandas imported
-[2026-04-18 15:09:22] librosa.feature imported
-[2026-04-18 15:09:22] soundfile imported
-[2026-04-18 15:09:22] pickle imported
-[2026-04-18 15:09:22] Starting sklearn import...
-[2026-04-18 15:09:25] sklearn.naive_bayes imported
-[2026-04-18 15:09:27] Starting imports...
-[2026-04-18 15:09:27] numpy imported
-[2026-04-18 15:09:28] pandas imported
-[2026-04-18 15:09:28] librosa.feature imported
-[2026-04-18 15:09:28] soundfile imported
-[2026-04-18 15:09:28] pickle imported
-[2026-04-18 15:09:28] Starting sklearn import...
-[2026-04-18 15:09:30] sklearn.naive_bayes imported
-[2026-04-18 15:10:01] Starting imports...
-[2026-04-18 15:10:01] numpy imported
-[2026-04-18 15:10:02] pandas imported
-[2026-04-18 15:10:02] librosa.feature imported
-[2026-04-18 15:10:02] soundfile imported
-[2026-04-18 15:10:02] pickle imported
-[2026-04-18 15:10:02] Starting sklearn import...
-[2026-04-18 15:10:04] sklearn.naive_bayes imported
-[2026-04-18 15:10:10] Starting imports...
-[2026-04-18 15:10:10] numpy imported
-[2026-04-18 15:10:11] pandas imported
-[2026-04-18 15:10:11] librosa.feature imported
-[2026-04-18 15:10:11] soundfile imported
-[2026-04-18 15:10:11] pickle imported
-[2026-04-18 15:10:11] Starting sklearn import...
-[2026-04-18 15:10:13] sklearn.naive_bayes imported
-[2026-04-18 16:32:57] Starting imports...
-[2026-04-18 16:32:57] numpy imported
-[2026-04-18 16:32:59] pandas imported
-[2026-04-18 16:32:59] librosa.feature imported
-[2026-04-18 16:32:59] soundfile imported
-[2026-04-18 16:32:59] pickle imported
-[2026-04-18 16:32:59] Starting sklearn import...
-[2026-04-18 16:33:02] sklearn.naive_bayes imported
-[2026-04-18 16:33:03] Starting imports...
-[2026-04-18 16:33:04] numpy imported
-[2026-04-18 16:33:05] pandas imported
-[2026-04-18 16:33:05] librosa.feature imported
-[2026-04-18 16:33:05] soundfile imported
-[2026-04-18 16:33:05] pickle imported
-[2026-04-18 16:33:05] Starting sklearn import...
-[2026-04-18 16:33:08] sklearn.naive_bayes imported
+[2026-04-15 14:54:48] Starting imports...
+[2026-04-15 14:54:48] numpy imported
+[2026-04-15 14:54:49] pandas imported
+[2026-04-15 14:54:49] librosa.feature imported
+[2026-04-15 14:54:49] soundfile imported
+[2026-04-15 14:54:49] pickle imported
+[2026-04-15 14:54:49] Starting sklearn import...
+[2026-04-15 14:54:50] sklearn.naive_bayes imported
+[2026-04-17 13:42:49] Starting imports...
+[2026-04-17 13:42:49] numpy imported
+[2026-04-17 13:42:50] pandas imported
+[2026-04-17 13:42:50] librosa.feature imported
+[2026-04-17 13:42:51] soundfile imported
+[2026-04-17 13:42:51] pickle imported
+[2026-04-17 13:42:51] Starting sklearn import...
+[2026-04-17 13:42:53] sklearn.naive_bayes imported
+[2026-04-17 13:43:54] Starting imports...
+[2026-04-17 13:43:54] numpy imported
+[2026-04-17 13:43:55] pandas imported
+[2026-04-17 13:43:55] librosa.feature imported
+[2026-04-17 13:43:55] soundfile imported
+[2026-04-17 13:43:55] pickle imported
+[2026-04-17 13:43:55] Starting sklearn import...
+[2026-04-17 13:43:57] sklearn.naive_bayes imported
+[2026-04-17 14:02:17] Starting imports...
+[2026-04-17 14:02:17] numpy imported
+[2026-04-17 14:02:17] pandas imported
+[2026-04-17 14:02:17] librosa.feature imported
+[2026-04-17 14:02:18] soundfile imported
+[2026-04-17 14:02:18] pickle imported
+[2026-04-17 14:02:18] Starting sklearn import...
+[2026-04-17 14:02:19] sklearn.naive_bayes imported
+[2026-04-17 14:06:24] Starting imports...
+[2026-04-17 14:06:24] numpy imported
+[2026-04-17 14:06:25] pandas imported
+[2026-04-17 14:06:25] librosa.feature imported
+[2026-04-17 14:06:25] soundfile imported
+[2026-04-17 14:06:25] pickle imported
+[2026-04-17 14:06:25] Starting sklearn import...
+[2026-04-17 14:06:27] sklearn.naive_bayes imported
+[2026-04-17 14:13:01] Starting imports...
+[2026-04-17 14:13:02] numpy imported
+[2026-04-17 14:13:02] pandas imported
+[2026-04-17 14:13:02] librosa.feature imported
+[2026-04-17 14:13:02] soundfile imported
+[2026-04-17 14:13:02] pickle imported
+[2026-04-17 14:13:02] Starting sklearn import...
+[2026-04-17 14:13:04] sklearn.naive_bayes imported
+[2026-04-17 14:13:34] Starting imports...
+[2026-04-17 14:13:34] numpy imported
+[2026-04-17 14:13:35] pandas imported
+[2026-04-17 14:13:35] librosa.feature imported
+[2026-04-17 14:13:35] soundfile imported
+[2026-04-17 14:13:35] pickle imported
+[2026-04-17 14:13:35] Starting sklearn import...
+[2026-04-17 14:13:37] sklearn.naive_bayes imported
+[2026-04-17 14:19:36] Starting imports...
+[2026-04-17 14:19:36] numpy imported
+[2026-04-17 14:19:36] pandas imported
+[2026-04-17 14:19:36] librosa.feature imported
+[2026-04-17 14:19:36] soundfile imported
+[2026-04-17 14:19:36] pickle imported
+[2026-04-17 14:19:36] Starting sklearn import...
+[2026-04-17 14:19:38] sklearn.naive_bayes imported
+[2026-04-17 14:22:14] Starting imports...
+[2026-04-17 14:22:14] numpy imported
+[2026-04-17 14:22:15] pandas imported
+[2026-04-17 14:22:15] librosa.feature imported
+[2026-04-17 14:22:15] soundfile imported
+[2026-04-17 14:22:15] pickle imported
+[2026-04-17 14:22:15] Starting sklearn import...
+[2026-04-17 14:22:16] sklearn.naive_bayes imported
+[2026-04-17 14:22:18] Starting imports...
+[2026-04-17 14:22:18] numpy imported
+[2026-04-17 14:22:19] pandas imported
+[2026-04-17 14:22:19] librosa.feature imported
+[2026-04-17 14:22:19] soundfile imported
+[2026-04-17 14:22:19] pickle imported
+[2026-04-17 14:22:19] Starting sklearn import...
+[2026-04-17 14:22:20] sklearn.naive_bayes imported
+[2026-04-17 14:22:55] Starting imports...
+[2026-04-17 14:22:55] numpy imported
+[2026-04-17 14:22:56] pandas imported
+[2026-04-17 14:22:56] librosa.feature imported
+[2026-04-17 14:22:56] soundfile imported
+[2026-04-17 14:22:56] pickle imported
+[2026-04-17 14:22:56] Starting sklearn import...
+[2026-04-17 14:22:57] sklearn.naive_bayes imported
+[2026-04-17 14:22:59] Starting imports...
+[2026-04-17 14:22:59] numpy imported
+[2026-04-17 14:22:59] pandas imported
+[2026-04-17 14:22:59] librosa.feature imported
+[2026-04-17 14:22:59] soundfile imported
+[2026-04-17 14:22:59] pickle imported
+[2026-04-17 14:22:59] Starting sklearn import...
+[2026-04-17 14:23:01] sklearn.naive_bayes imported
+[2026-04-17 14:23:14] Starting imports...
+[2026-04-17 14:23:14] Starting imports...
+[2026-04-17 14:23:14] numpy imported
+[2026-04-17 14:23:14] numpy imported
+[2026-04-17 14:23:15] pandas imported
+[2026-04-17 14:23:15] pandas imported
+[2026-04-17 14:23:15] librosa.feature imported
+[2026-04-17 14:23:15] librosa.feature imported
+[2026-04-17 14:23:15] soundfile imported
+[2026-04-17 14:23:15] pickle imported
+[2026-04-17 14:23:15] Starting sklearn import...
+[2026-04-17 14:23:15] soundfile imported
+[2026-04-17 14:23:15] pickle imported
+[2026-04-17 14:23:15] Starting sklearn import...
+[2026-04-17 14:23:18] sklearn.naive_bayes imported
+[2026-04-17 14:23:18] sklearn.naive_bayes imported
+[2026-04-17 14:23:51] Starting imports...
+[2026-04-17 14:23:51] numpy imported
+[2026-04-17 14:23:51] pandas imported
+[2026-04-17 14:23:51] librosa.feature imported
+[2026-04-17 14:23:51] soundfile imported
+[2026-04-17 14:23:51] pickle imported
+[2026-04-17 14:23:51] Starting sklearn import...
+[2026-04-17 14:23:53] sklearn.naive_bayes imported
+[2026-04-17 14:23:54] Starting imports...
+[2026-04-17 14:23:54] numpy imported
+[2026-04-17 14:23:55] pandas imported
+[2026-04-17 14:23:55] librosa.feature imported
+[2026-04-17 14:23:55] soundfile imported
+[2026-04-17 14:23:55] pickle imported
+[2026-04-17 14:23:55] Starting sklearn import...
+[2026-04-17 14:23:56] sklearn.naive_bayes imported
+[2026-04-17 14:43:04] Starting imports...
+[2026-04-17 14:43:04] numpy imported
+[2026-04-17 14:43:05] pandas imported
+[2026-04-17 14:43:05] librosa.feature imported
+[2026-04-17 14:43:05] soundfile imported
+[2026-04-17 14:43:05] pickle imported
+[2026-04-17 14:43:05] Starting sklearn import...
+[2026-04-17 14:43:06] sklearn.naive_bayes imported
+[2026-04-17 14:43:48] Starting imports...
+[2026-04-17 14:43:48] numpy imported
+[2026-04-17 14:43:49] pandas imported
+[2026-04-17 14:43:49] librosa.feature imported
+[2026-04-17 14:43:49] soundfile imported
+[2026-04-17 14:43:49] pickle imported
+[2026-04-17 14:43:49] Starting sklearn import...
+[2026-04-17 14:43:50] sklearn.naive_bayes imported
+[2026-04-17 15:05:00] Starting imports...
+[2026-04-17 15:05:01] numpy imported
+[2026-04-17 15:05:03] pandas imported
+[2026-04-17 15:05:03] librosa.feature imported
+[2026-04-17 15:05:03] soundfile imported
+[2026-04-17 15:05:03] pickle imported
+[2026-04-17 15:05:03] Starting sklearn import...
+[2026-04-17 15:05:05] sklearn.naive_bayes imported
+[2026-04-17 15:19:25] Starting imports...
+[2026-04-17 15:19:25] numpy imported
+[2026-04-17 15:19:26] pandas imported
+[2026-04-17 15:19:26] librosa.feature imported
+[2026-04-17 15:19:26] soundfile imported
+[2026-04-17 15:19:26] pickle imported
+[2026-04-17 15:19:26] Starting sklearn import...
+[2026-04-17 15:19:29] sklearn.naive_bayes imported
+[2026-04-17 15:19:31] Starting imports...
+[2026-04-17 15:19:32] numpy imported
+[2026-04-17 15:19:33] pandas imported
+[2026-04-17 15:19:33] librosa.feature imported
+[2026-04-17 15:19:33] soundfile imported
+[2026-04-17 15:19:33] pickle imported
+[2026-04-17 15:19:33] Starting sklearn import...
+[2026-04-17 15:19:36] sklearn.naive_bayes imported
+[2026-04-17 15:21:01] Starting imports...
+[2026-04-17 15:21:01] numpy imported
+[2026-04-17 15:21:02] pandas imported
+[2026-04-17 15:21:02] librosa.feature imported
+[2026-04-17 15:21:02] soundfile imported
+[2026-04-17 15:21:02] pickle imported
+[2026-04-17 15:21:02] Starting sklearn import...
+[2026-04-17 15:21:06] sklearn.naive_bayes imported
+[2026-04-17 15:21:15] Starting imports...
+[2026-04-17 15:21:15] numpy imported
+[2026-04-17 15:21:20] pandas imported
+[2026-04-17 15:21:20] librosa.feature imported
+[2026-04-17 15:21:20] soundfile imported
+[2026-04-17 15:21:20] pickle imported
+[2026-04-17 15:21:20] Starting sklearn import...
+[2026-04-17 15:21:24] sklearn.naive_bayes imported
+[2026-04-17 15:22:30] Starting imports...
+[2026-04-17 15:22:30] numpy imported
+[2026-04-17 15:22:31] pandas imported
+[2026-04-17 15:22:31] librosa.feature imported
+[2026-04-17 15:22:31] soundfile imported
+[2026-04-17 15:22:31] pickle imported
+[2026-04-17 15:22:31] Starting sklearn import...
+[2026-04-17 15:22:36] sklearn.naive_bayes imported
+[2026-04-17 15:22:39] Starting imports...
+[2026-04-17 15:22:39] numpy imported
+[2026-04-17 15:22:41] pandas imported
+[2026-04-17 15:22:41] librosa.feature imported
+[2026-04-17 15:22:41] soundfile imported
+[2026-04-17 15:22:41] pickle imported
+[2026-04-17 15:22:41] Starting sklearn import...
+[2026-04-17 15:22:44] sklearn.naive_bayes imported
+[2026-04-17 15:37:00] Starting imports...
+[2026-04-17 15:37:00] numpy imported
+[2026-04-17 15:37:01] pandas imported
+[2026-04-17 15:37:01] librosa.feature imported
+[2026-04-17 15:37:02] soundfile imported
+[2026-04-17 15:37:02] pickle imported
+[2026-04-17 15:37:02] Starting sklearn import...
+[2026-04-17 15:37:05] sklearn.naive_bayes imported
+[2026-04-17 15:38:22] Starting imports...
+[2026-04-17 15:38:22] numpy imported
+[2026-04-17 15:38:25] pandas imported
+[2026-04-17 15:38:25] librosa.feature imported
+[2026-04-17 15:38:25] soundfile imported
+[2026-04-17 15:38:25] pickle imported
+[2026-04-17 15:38:25] Starting sklearn import...
+[2026-04-17 15:38:29] sklearn.naive_bayes imported
+[2026-04-17 15:38:35] Starting imports...
+[2026-04-17 15:38:35] numpy imported
+[2026-04-17 15:38:37] pandas imported
+[2026-04-17 15:38:37] librosa.feature imported
+[2026-04-17 15:38:37] soundfile imported
+[2026-04-17 15:38:37] pickle imported
+[2026-04-17 15:38:37] Starting sklearn import...
+[2026-04-17 15:38:42] sklearn.naive_bayes imported
+[2026-04-17 15:38:52] Starting imports...
+[2026-04-17 15:38:52] numpy imported
+[2026-04-17 15:38:54] pandas imported
+[2026-04-17 15:38:54] librosa.feature imported
+[2026-04-17 15:38:54] soundfile imported
+[2026-04-17 15:38:54] pickle imported
+[2026-04-17 15:38:54] Starting sklearn import...
+[2026-04-17 15:38:57] sklearn.naive_bayes imported
+[2026-04-17 15:43:41] Starting imports...
+[2026-04-17 15:43:41] numpy imported
+[2026-04-17 15:43:43] pandas imported
+[2026-04-17 15:43:43] librosa.feature imported
+[2026-04-17 15:43:43] soundfile imported
+[2026-04-17 15:43:43] pickle imported
+[2026-04-17 15:43:43] Starting sklearn import...
+[2026-04-17 15:43:46] sklearn.naive_bayes imported
+[2026-04-17 15:43:48] Starting imports...
+[2026-04-17 15:43:49] numpy imported
+[2026-04-17 15:43:50] pandas imported
+[2026-04-17 15:43:50] librosa.feature imported
+[2026-04-17 15:43:50] soundfile imported
+[2026-04-17 15:43:50] pickle imported
+[2026-04-17 15:43:50] Starting sklearn import...
+[2026-04-17 15:43:53] sklearn.naive_bayes imported
+[2026-04-17 15:46:23] Starting imports...
+[2026-04-17 15:46:23] numpy imported
+[2026-04-17 15:46:25] pandas imported
+[2026-04-17 15:46:25] librosa.feature imported
+[2026-04-17 15:46:25] soundfile imported
+[2026-04-17 15:46:25] pickle imported
+[2026-04-17 15:46:25] Starting sklearn import...
+[2026-04-17 15:46:27] sklearn.naive_bayes imported
+[2026-04-17 15:46:29] Starting imports...
+[2026-04-17 15:46:30] numpy imported
+[2026-04-17 15:46:31] pandas imported
+[2026-04-17 15:46:31] librosa.feature imported
+[2026-04-17 15:46:31] soundfile imported
+[2026-04-17 15:46:31] pickle imported
+[2026-04-17 15:46:31] Starting sklearn import...
+[2026-04-17 15:46:34] sklearn.naive_bayes imported
+[2026-04-17 15:46:45] Starting imports...
+[2026-04-17 15:46:45] numpy imported
+[2026-04-17 15:46:47] pandas imported
+[2026-04-17 15:46:47] librosa.feature imported
+[2026-04-17 15:46:47] soundfile imported
+[2026-04-17 15:46:47] pickle imported
+[2026-04-17 15:46:47] Starting sklearn import...
+[2026-04-17 15:46:50] sklearn.naive_bayes imported
+[2026-04-17 15:51:04] Starting analysis for: xc26789.flac
+[2026-04-17 15:51:04] Starting audio load: uploads\xc26789.flac
+[2026-04-17 15:51:09] Starting imports...
+[2026-04-17 15:51:09] numpy imported
+[2026-04-17 15:51:11] pandas imported
+[2026-04-17 15:51:11] librosa.feature imported
+[2026-04-17 15:51:11] soundfile imported
+[2026-04-17 15:51:11] pickle imported
+[2026-04-17 15:51:11] Starting sklearn import...
+[2026-04-17 15:51:14] sklearn.naive_bayes imported
+[2026-04-17 15:51:14] Starting analysis for: xc26789.flac
+[2026-04-17 15:51:14] Starting audio load: uploads\xc26789.flac
+[2026-04-17 15:51:19] Starting imports...
+[2026-04-17 15:51:19] numpy imported
+[2026-04-17 15:51:20] pandas imported
+[2026-04-17 15:51:20] librosa.feature imported
+[2026-04-17 15:51:20] soundfile imported
+[2026-04-17 15:51:20] pickle imported
+[2026-04-17 15:51:20] Starting sklearn import...
+[2026-04-17 15:51:23] sklearn.naive_bayes imported
+[2026-04-17 15:51:24] Starting analysis for: xc26789.flac
+[2026-04-17 15:51:24] Starting audio load: uploads\xc26789.flac
+[2026-04-17 15:51:29] Starting imports...
+[2026-04-17 15:51:29] numpy imported
+[2026-04-17 15:51:31] pandas imported
+[2026-04-17 15:51:31] librosa.feature imported
+[2026-04-17 15:51:31] soundfile imported
+[2026-04-17 15:51:31] pickle imported
+[2026-04-17 15:51:31] Starting sklearn import...
+[2026-04-17 15:51:33] sklearn.naive_bayes imported
+[2026-04-17 15:51:33] Starting analysis for: xc26789.flac
+[2026-04-17 15:51:33] Starting audio load: uploads\xc26789.flac
+[2026-04-17 15:52:19] Audio loaded successfully: 3670267 samples at 22050 Hz
+[2026-04-17 15:52:28] Analysis successful for: xc26789.flac
+[2026-04-17 15:52:51] Starting analysis for: xc27060.flac
+[2026-04-17 15:52:51] Starting audio load: uploads\xc27060.flac
+[2026-04-17 15:52:51] Audio loaded successfully: 1613947 samples at 22050 Hz
+[2026-04-17 15:52:53] Analysis successful for: xc27060.flac
+[2026-04-17 23:54:09] Starting imports...
+[2026-04-17 23:54:10] numpy imported
+[2026-04-17 23:54:11] pandas imported
+[2026-04-17 23:54:11] librosa.feature imported
+[2026-04-17 23:54:11] soundfile imported
+[2026-04-17 23:54:11] pickle imported
+[2026-04-17 23:54:11] Starting sklearn import...
+[2026-04-17 23:54:14] sklearn.naive_bayes imported
+[2026-04-18 00:03:53] Starting imports...
+[2026-04-18 00:03:53] numpy imported
+[2026-04-18 00:03:53] pandas imported
+[2026-04-18 00:03:53] librosa.feature imported
+[2026-04-18 00:03:53] soundfile imported
+[2026-04-18 00:03:53] pickle imported
+[2026-04-18 00:03:53] Starting sklearn import...
+[2026-04-18 00:03:55] sklearn.naive_bayes imported
+[2026-04-18 00:03:56] Starting imports...
+[2026-04-18 00:03:57] numpy imported
+[2026-04-18 00:03:57] pandas imported
+[2026-04-18 00:03:57] librosa.feature imported
+[2026-04-18 00:03:57] soundfile imported
+[2026-04-18 00:03:57] pickle imported
+[2026-04-18 00:03:57] Starting sklearn import...
+[2026-04-18 00:03:59] sklearn.naive_bayes imported
+[2026-04-18 00:06:55] Starting imports...
+[2026-04-18 00:06:55] numpy imported
+[2026-04-18 00:06:56] pandas imported
+[2026-04-18 00:06:56] librosa.feature imported
+[2026-04-18 00:06:56] soundfile imported
+[2026-04-18 00:06:56] pickle imported
+[2026-04-18 00:06:56] Starting sklearn import...
+[2026-04-18 00:06:57] sklearn.naive_bayes imported
+[2026-04-18 00:06:58] Starting imports...
+[2026-04-18 00:06:59] numpy imported
+[2026-04-18 00:06:59] pandas imported
+[2026-04-18 00:06:59] librosa.feature imported
+[2026-04-18 00:06:59] soundfile imported
+[2026-04-18 00:06:59] pickle imported
+[2026-04-18 00:06:59] Starting sklearn import...
+[2026-04-18 00:07:01] sklearn.naive_bayes imported
+[2026-04-18 00:16:47] Starting imports...
+[2026-04-18 00:16:47] numpy imported
+[2026-04-18 00:16:48] pandas imported
+[2026-04-18 00:16:48] librosa.feature imported
+[2026-04-18 00:16:48] soundfile imported
+[2026-04-18 00:16:48] pickle imported
+[2026-04-18 00:16:48] Starting sklearn import...
+[2026-04-18 00:16:50] sklearn.naive_bayes imported
+[2026-04-18 00:16:51] Starting imports...
+[2026-04-18 00:16:51] numpy imported
+[2026-04-18 00:16:52] pandas imported
+[2026-04-18 00:16:52] librosa.feature imported
+[2026-04-18 00:16:52] soundfile imported
+[2026-04-18 00:16:52] pickle imported
+[2026-04-18 00:16:52] Starting sklearn import...
+[2026-04-18 00:16:53] sklearn.naive_bayes imported
+[2026-04-18 00:17:02] Starting imports...
+[2026-04-18 00:17:02] Starting imports...
+[2026-04-18 00:17:02] Starting imports...
+[2026-04-18 00:17:02] Starting imports...
+[2026-04-18 00:17:02] numpy imported
+[2026-04-18 00:17:02] numpy imported
+[2026-04-18 00:17:02] numpy imported
+[2026-04-18 00:17:02] numpy imported
+[2026-04-18 00:17:03] pandas imported
+[2026-04-18 00:17:03] librosa.feature imported
+[2026-04-18 00:17:03] pandas imported
+[2026-04-18 00:17:03] soundfile imported
+[2026-04-18 00:17:03] pandas imported
+[2026-04-18 00:17:03] Starting sklearn import...
+[2026-04-18 00:17:03] librosa.feature imported
+[2026-04-18 00:17:03] librosa.feature imported
+[2026-04-18 00:17:03] soundfile imported
+[2026-04-18 00:17:03] soundfile imported
+[2026-04-18 00:17:03] pickle imported
+[2026-04-18 00:17:03] pickle imported
+[2026-04-18 00:17:03] Starting sklearn import...
+[2026-04-18 00:17:03] Starting sklearn import...
+[2026-04-18 00:17:04] pandas imported
+[2026-04-18 00:17:04] librosa.feature imported
+[2026-04-18 00:17:04] soundfile imported
+[2026-04-18 00:17:04] pickle imported
+[2026-04-18 00:17:04] Starting sklearn import...
+[2026-04-18 00:17:07] sklearn.naive_bayes imported
+[2026-04-18 00:17:07] sklearn.naive_bayes imported
+[2026-04-18 00:17:07] sklearn.naive_bayes imported
+[2026-04-18 00:17:07] sklearn.naive_bayes imported
+[2026-04-18 00:26:42] Starting imports...
+[2026-04-18 00:26:42] numpy imported
+[2026-04-18 00:26:43] pandas imported
+[2026-04-18 00:26:43] librosa.feature imported
+[2026-04-18 00:26:43] soundfile imported
+[2026-04-18 00:26:43] pickle imported
+[2026-04-18 00:26:43] Starting sklearn import...
+[2026-04-18 00:26:45] sklearn.naive_bayes imported
+[2026-04-18 00:26:46] Starting imports...
+[2026-04-18 00:26:46] numpy imported
+[2026-04-18 00:26:47] pandas imported
+[2026-04-18 00:26:47] librosa.feature imported
+[2026-04-18 00:26:47] soundfile imported
+[2026-04-18 00:26:47] pickle imported
+[2026-04-18 00:26:47] Starting sklearn import...
+[2026-04-18 00:26:48] sklearn.naive_bayes imported
+[2026-04-18 01:02:20] Starting imports...
+[2026-04-18 01:02:20] Starting imports...
+[2026-04-18 01:02:20] Starting imports...
+[2026-04-18 01:02:20] Starting imports...
+[2026-04-18 01:02:20] Starting imports...
+[2026-04-18 01:02:20] numpy imported
+[2026-04-18 01:02:20] numpy imported
+[2026-04-18 01:02:20] numpy imported
+[2026-04-18 01:02:20] numpy imported
+[2026-04-18 01:02:20] numpy imported
+[2026-04-18 01:02:21] pandas imported
+[2026-04-18 01:02:21] pandas imported
+[2026-04-18 01:02:21] pandas imported
+[2026-04-18 01:02:21] librosa.feature imported
+[2026-04-18 01:02:21] soundfile imported
+[2026-04-18 01:02:21] pickle imported
+[2026-04-18 01:02:21] soundfile imported
+[2026-04-18 01:02:21] Starting sklearn import...
+[2026-04-18 01:02:21] pickle imported
+[2026-04-18 01:02:21] Starting sklearn import...
+[2026-04-18 01:02:21] Starting sklearn import...
+[2026-04-18 01:02:21] pandas imported
+[2026-04-18 01:02:21] librosa.feature imported
+[2026-04-18 01:02:21] soundfile imported
+[2026-04-18 01:02:21] pickle imported
+[2026-04-18 01:02:21] Starting sklearn import...
+[2026-04-18 01:02:21] pandas imported
+[2026-04-18 01:02:21] librosa.feature imported
+[2026-04-18 01:02:21] soundfile imported
+[2026-04-18 01:02:21] pickle imported
+[2026-04-18 01:02:21] Starting sklearn import...
+[2026-04-18 01:02:24] sklearn.naive_bayes imported
+[2026-04-18 01:02:24] sklearn.naive_bayes imported
+[2026-04-18 01:02:24] sklearn.naive_bayes imported
+[2026-04-18 01:02:24] sklearn.naive_bayes imported
+[2026-04-18 01:02:24] sklearn.naive_bayes imported
+[2026-04-18 01:02:26] Starting imports...
+[2026-04-18 01:02:26] Starting imports...
+[2026-04-18 01:02:26] Starting imports...
+[2026-04-18 01:02:26] Starting imports...
+[2026-04-18 01:02:26] Starting imports...
+[2026-04-18 01:02:26] numpy imported
+[2026-04-18 01:02:26] numpy imported
+[2026-04-18 01:02:26] numpy imported
+[2026-04-18 01:02:26] numpy imported
+[2026-04-18 01:02:26] numpy imported
+[2026-04-18 01:02:27] pandas imported
+[2026-04-18 01:02:27] pandas imported
+[2026-04-18 01:02:27] pandas imported
+[2026-04-18 01:02:27] librosa.feature imported
+[2026-04-18 01:02:27] librosa.feature imported
+[2026-04-18 01:02:27] librosa.feature imported
+[2026-04-18 01:02:27] soundfile imported
+[2026-04-18 01:02:27] pickle imported
+[2026-04-18 01:02:27] soundfile imported
+[2026-04-18 01:02:27] Starting sklearn import...
+[2026-04-18 01:02:27] pickle imported
+[2026-04-18 01:02:27] soundfile imported
+[2026-04-18 01:02:27] Starting sklearn import...
+[2026-04-18 01:02:27] pickle imported
+[2026-04-18 01:02:27] Starting sklearn import...
+[2026-04-18 01:02:27] pandas imported
+[2026-04-18 01:02:27] librosa.feature imported
+[2026-04-18 01:02:27] soundfile imported
+[2026-04-18 01:02:27] pickle imported
+[2026-04-18 01:02:27] Starting sklearn import...
+[2026-04-18 01:02:27] pandas imported
+[2026-04-18 01:02:27] librosa.feature imported
+[2026-04-18 01:02:27] soundfile imported
+[2026-04-18 01:02:27] pickle imported
+[2026-04-18 01:02:27] Starting sklearn import...
+[2026-04-18 01:02:29] sklearn.naive_bayes imported
+[2026-04-18 01:02:29] sklearn.naive_bayes imported
+[2026-04-18 01:02:29] sklearn.naive_bayes imported
+[2026-04-18 01:02:29] sklearn.naive_bayes imported
+[2026-04-18 01:02:29] sklearn.naive_bayes imported
+[2026-04-18 14:47:09] Starting imports...
+[2026-04-18 14:47:09] numpy imported
+[2026-04-18 14:47:11] pandas imported
+[2026-04-18 14:47:11] librosa.feature imported
+[2026-04-18 14:47:11] soundfile imported
+[2026-04-18 14:47:11] pickle imported
+[2026-04-18 14:47:11] Starting sklearn import...
+[2026-04-18 14:47:15] sklearn.naive_bayes imported
+[2026-04-18 14:47:17] Starting imports...
+[2026-04-18 14:47:17] numpy imported
+[2026-04-18 14:47:18] pandas imported
+[2026-04-18 14:47:18] librosa.feature imported
+[2026-04-18 14:47:18] soundfile imported
+[2026-04-18 14:47:18] pickle imported
+[2026-04-18 14:47:18] Starting sklearn import...
+[2026-04-18 14:47:21] sklearn.naive_bayes imported
+[2026-04-18 14:59:20] Starting imports...
+[2026-04-18 14:59:20] numpy imported
+[2026-04-18 14:59:23] pandas imported
+[2026-04-18 14:59:23] librosa.feature imported
+[2026-04-18 14:59:23] soundfile imported
+[2026-04-18 14:59:23] pickle imported
+[2026-04-18 14:59:23] Starting sklearn import...
+[2026-04-18 14:59:27] sklearn.naive_bayes imported
+[2026-04-18 15:00:42] Starting imports...
+[2026-04-18 15:00:42] numpy imported
+[2026-04-18 15:00:43] pandas imported
+[2026-04-18 15:00:43] librosa.feature imported
+[2026-04-18 15:00:43] soundfile imported
+[2026-04-18 15:00:43] pickle imported
+[2026-04-18 15:00:43] Starting sklearn import...
+[2026-04-18 15:00:47] sklearn.naive_bayes imported
+[2026-04-18 15:00:49] Starting imports...
+[2026-04-18 15:00:49] numpy imported
+[2026-04-18 15:00:51] pandas imported
+[2026-04-18 15:00:51] librosa.feature imported
+[2026-04-18 15:00:51] soundfile imported
+[2026-04-18 15:00:51] pickle imported
+[2026-04-18 15:00:51] Starting sklearn import...
+[2026-04-18 15:00:53] sklearn.naive_bayes imported
+[2026-04-18 15:01:11] Starting imports...
+[2026-04-18 15:01:12] numpy imported
+[2026-04-18 15:01:13] pandas imported
+[2026-04-18 15:01:13] librosa.feature imported
+[2026-04-18 15:01:13] soundfile imported
+[2026-04-18 15:01:13] pickle imported
+[2026-04-18 15:01:13] Starting sklearn import...
+[2026-04-18 15:01:16] sklearn.naive_bayes imported
+[2026-04-18 15:02:11] Starting imports...
+[2026-04-18 15:02:11] numpy imported
+[2026-04-18 15:02:12] pandas imported
+[2026-04-18 15:02:12] librosa.feature imported
+[2026-04-18 15:02:12] soundfile imported
+[2026-04-18 15:02:12] pickle imported
+[2026-04-18 15:02:12] Starting sklearn import...
+[2026-04-18 15:02:15] sklearn.naive_bayes imported
+[2026-04-18 15:02:30] Starting imports...
+[2026-04-18 15:02:30] numpy imported
+[2026-04-18 15:02:31] pandas imported
+[2026-04-18 15:02:31] librosa.feature imported
+[2026-04-18 15:02:31] soundfile imported
+[2026-04-18 15:02:31] pickle imported
+[2026-04-18 15:02:31] Starting sklearn import...
+[2026-04-18 15:02:33] sklearn.naive_bayes imported
+[2026-04-18 15:02:34] Starting imports...
+[2026-04-18 15:02:34] numpy imported
+[2026-04-18 15:02:35] pandas imported
+[2026-04-18 15:02:35] librosa.feature imported
+[2026-04-18 15:02:35] soundfile imported
+[2026-04-18 15:02:35] pickle imported
+[2026-04-18 15:02:35] Starting sklearn import...
+[2026-04-18 15:02:38] sklearn.naive_bayes imported
+[2026-04-18 15:07:49] Starting imports...
+[2026-04-18 15:07:49] numpy imported
+[2026-04-18 15:07:50] pandas imported
+[2026-04-18 15:07:50] librosa.feature imported
+[2026-04-18 15:07:50] soundfile imported
+[2026-04-18 15:07:50] pickle imported
+[2026-04-18 15:07:50] Starting sklearn import...
+[2026-04-18 15:07:51] sklearn.naive_bayes imported
+[2026-04-18 15:07:52] Starting imports...
+[2026-04-18 15:07:52] numpy imported
+[2026-04-18 15:07:53] pandas imported
+[2026-04-18 15:07:53] librosa.feature imported
+[2026-04-18 15:07:53] soundfile imported
+[2026-04-18 15:07:53] pickle imported
+[2026-04-18 15:07:53] Starting sklearn import...
+[2026-04-18 15:07:55] sklearn.naive_bayes imported
+[2026-04-18 15:08:34] Starting imports...
+[2026-04-18 15:08:34] Starting imports...
+[2026-04-18 15:08:34] numpy imported
+[2026-04-18 15:08:34] numpy imported
+[2026-04-18 15:08:36] pandas imported
+[2026-04-18 15:08:36] librosa.feature imported
+[2026-04-18 15:08:36] pandas imported
+[2026-04-18 15:08:36] librosa.feature imported
+[2026-04-18 15:08:36] soundfile imported
+[2026-04-18 15:08:36] pickle imported
+[2026-04-18 15:08:36] Starting sklearn import...
+[2026-04-18 15:08:36] soundfile imported
+[2026-04-18 15:08:36] pickle imported
+[2026-04-18 15:08:36] Starting sklearn import...
+[2026-04-18 15:08:39] sklearn.naive_bayes imported
+[2026-04-18 15:08:39] sklearn.naive_bayes imported
+[2026-04-18 15:09:34] Starting imports...
+[2026-04-18 15:09:34] numpy imported
+[2026-04-18 15:09:34] pandas imported
+[2026-04-18 15:09:34] librosa.feature imported
+[2026-04-18 15:09:34] soundfile imported
+[2026-04-18 15:09:34] pickle imported
+[2026-04-18 15:09:34] Starting sklearn import...
+[2026-04-18 15:09:37] sklearn.naive_bayes imported
+[2026-04-18 15:09:38] Starting imports...
+[2026-04-18 15:09:39] numpy imported
+[2026-04-18 15:09:40] pandas imported
+[2026-04-18 15:09:40] librosa.feature imported
+[2026-04-18 15:09:40] soundfile imported
+[2026-04-18 15:09:40] pickle imported
+[2026-04-18 15:09:40] Starting sklearn import...
+[2026-04-18 15:09:42] sklearn.naive_bayes imported
+[2026-04-18 15:14:01] Starting imports...
+[2026-04-18 15:14:01] numpy imported
+[2026-04-18 15:14:02] pandas imported
+[2026-04-18 15:14:02] librosa.feature imported
+[2026-04-18 15:14:02] soundfile imported
+[2026-04-18 15:14:02] pickle imported
+[2026-04-18 15:14:02] Starting sklearn import...
+[2026-04-18 15:14:04] sklearn.naive_bayes imported
+[2026-04-18 15:14:05] Starting imports...
+[2026-04-18 15:14:05] numpy imported
+[2026-04-18 15:14:06] pandas imported
+[2026-04-18 15:14:06] librosa.feature imported
+[2026-04-18 15:14:06] soundfile imported
+[2026-04-18 15:14:06] pickle imported
+[2026-04-18 15:14:06] Starting sklearn import...
+[2026-04-18 15:14:09] sklearn.naive_bayes imported
+[2026-04-18 15:15:11] Starting imports...
+[2026-04-18 15:15:11] numpy imported
+[2026-04-18 15:15:12] pandas imported
+[2026-04-18 15:15:12] librosa.feature imported
+[2026-04-18 15:15:12] soundfile imported
+[2026-04-18 15:15:12] pickle imported
+[2026-04-18 15:15:12] Starting sklearn import...
+[2026-04-18 15:15:15] sklearn.naive_bayes imported
+[2026-04-18 15:16:32] Starting imports...
+[2026-04-18 15:16:32] numpy imported
+[2026-04-18 15:16:33] pandas imported
+[2026-04-18 15:16:33] librosa.feature imported
+[2026-04-18 15:16:33] soundfile imported
+[2026-04-18 15:16:33] pickle imported
+[2026-04-18 15:16:33] Starting sklearn import...
+[2026-04-18 15:16:35] sklearn.naive_bayes imported
+[2026-04-18 15:16:39] Starting imports...
+[2026-04-18 15:16:39] numpy imported
+[2026-04-18 15:16:40] pandas imported
+[2026-04-18 15:16:40] librosa.feature imported
+[2026-04-18 15:16:40] soundfile imported
+[2026-04-18 15:16:40] pickle imported
+[2026-04-18 15:16:40] Starting sklearn import...
+[2026-04-18 15:16:42] sklearn.naive_bayes imported
+[2026-04-18 15:17:02] Starting imports...
+[2026-04-18 15:17:02] numpy imported
+[2026-04-18 15:17:03] pandas imported
+[2026-04-18 15:17:03] librosa.feature imported
+[2026-04-18 15:17:03] soundfile imported
+[2026-04-18 15:17:03] pickle imported
+[2026-04-18 15:17:03] Starting sklearn import...
+[2026-04-18 15:17:04] sklearn.naive_bayes imported
+[2026-04-18 15:17:20] Starting imports...
+[2026-04-18 15:17:20] numpy imported
+[2026-04-18 15:17:21] pandas imported
+[2026-04-18 15:17:21] librosa.feature imported
+[2026-04-18 15:17:21] soundfile imported
+[2026-04-18 15:17:21] pickle imported
+[2026-04-18 15:17:21] Starting sklearn import...
+[2026-04-18 15:17:23] sklearn.naive_bayes imported
+[2026-04-18 15:17:47] Starting imports...
+[2026-04-18 15:17:47] numpy imported
+[2026-04-18 15:17:48] pandas imported
+[2026-04-18 15:17:48] librosa.feature imported
+[2026-04-18 15:17:48] soundfile imported
+[2026-04-18 15:17:48] pickle imported
+[2026-04-18 15:17:48] Starting sklearn import...
+[2026-04-18 15:17:50] sklearn.naive_bayes imported
+[2026-04-18 15:28:06] Starting imports...
+[2026-04-18 15:28:06] numpy imported
+[2026-04-18 15:28:07] pandas imported
+[2026-04-18 15:28:07] librosa.feature imported
+[2026-04-18 15:28:07] soundfile imported
+[2026-04-18 15:28:07] pickle imported
+[2026-04-18 15:28:07] Starting sklearn import...
+[2026-04-18 15:28:09] sklearn.naive_bayes imported
+[2026-04-18 15:28:35] Starting imports...
+[2026-04-18 15:28:35] numpy imported
+[2026-04-18 15:28:36] pandas imported
+[2026-04-18 15:28:36] librosa.feature imported
+[2026-04-18 15:28:36] soundfile imported
+[2026-04-18 15:28:36] pickle imported
+[2026-04-18 15:28:36] Starting sklearn import...
+[2026-04-18 15:28:38] sklearn.naive_bayes imported
+[2026-04-18 15:28:41] Starting imports...
+[2026-04-18 15:28:41] numpy imported
+[2026-04-18 15:28:42] pandas imported
+[2026-04-18 15:28:42] librosa.feature imported
+[2026-04-18 15:28:42] soundfile imported
+[2026-04-18 15:28:42] pickle imported
+[2026-04-18 15:28:42] Starting sklearn import...
+[2026-04-18 15:28:44] sklearn.naive_bayes imported
+[2026-04-18 15:28:52] Starting imports...
+[2026-04-18 15:28:52] numpy imported
+[2026-04-18 15:28:53] pandas imported
+[2026-04-18 15:28:53] librosa.feature imported
+[2026-04-18 15:28:53] soundfile imported
+[2026-04-18 15:28:53] pickle imported
+[2026-04-18 15:28:53] Starting sklearn import...
+[2026-04-18 15:29:19] Starting imports...
+[2026-04-18 15:29:19] numpy imported
+[2026-04-18 15:29:20] pandas imported
+[2026-04-18 15:29:20] librosa.feature imported
+[2026-04-18 15:29:20] soundfile imported
+[2026-04-18 15:29:20] pickle imported
+[2026-04-18 15:29:20] Starting sklearn import...
+[2026-04-18 15:29:22] sklearn.naive_bayes imported
+[2026-04-18 15:29:23] Starting imports...
+[2026-04-18 15:29:23] numpy imported
+[2026-04-18 15:29:24] pandas imported
+[2026-04-18 15:29:24] librosa.feature imported
+[2026-04-18 15:29:24] soundfile imported
+[2026-04-18 15:29:24] pickle imported
+[2026-04-18 15:29:24] Starting sklearn import...
+[2026-04-18 15:29:25] sklearn.naive_bayes imported
+[2026-04-18 16:12:35] Starting imports...
+[2026-04-18 16:12:35] numpy imported
+[2026-04-18 16:12:36] pandas imported
+[2026-04-18 16:12:36] librosa.feature imported
+[2026-04-18 16:12:36] soundfile imported
+[2026-04-18 16:12:36] pickle imported
+[2026-04-18 16:12:36] Starting sklearn import...
+[2026-04-18 16:12:38] sklearn.naive_bayes imported
+[2026-04-18 16:15:04] Starting imports...
+[2026-04-18 16:15:05] numpy imported
+[2026-04-18 16:15:06] pandas imported
+[2026-04-18 16:15:06] librosa.feature imported
+[2026-04-18 16:15:06] soundfile imported
+[2026-04-18 16:15:06] pickle imported
+[2026-04-18 16:15:06] Starting sklearn import...
+[2026-04-18 16:15:08] sklearn.naive_bayes imported
+[2026-04-18 16:15:12] Starting imports...
+[2026-04-18 16:15:12] numpy imported
+[2026-04-18 16:15:13] pandas imported
+[2026-04-18 16:15:13] librosa.feature imported
+[2026-04-18 16:15:13] soundfile imported
+[2026-04-18 16:15:13] pickle imported
+[2026-04-18 16:15:13] Starting sklearn import...
+[2026-04-18 16:15:14] sklearn.naive_bayes imported
+[2026-04-18 16:15:53] Starting imports...
+[2026-04-18 16:15:54] numpy imported
+[2026-04-18 16:15:54] pandas imported
+[2026-04-18 16:15:54] librosa.feature imported
+[2026-04-18 16:15:54] soundfile imported
+[2026-04-18 16:15:54] pickle imported
+[2026-04-18 16:15:54] Starting sklearn import...
+[2026-04-18 16:15:56] sklearn.naive_bayes imported
+[2026-04-18 16:15:57] Starting imports...
+[2026-04-18 16:15:57] numpy imported
+[2026-04-18 16:15:57] pandas imported
+[2026-04-18 16:15:57] librosa.feature imported
+[2026-04-18 16:15:57] soundfile imported
+[2026-04-18 16:15:57] pickle imported
+[2026-04-18 16:15:57] Starting sklearn import...
+[2026-04-18 16:15:59] sklearn.naive_bayes imported
+[2026-04-18 16:16:20] Starting analysis for: xc27060.flac
+[2026-04-18 16:16:20] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:16:24] Starting imports...
+[2026-04-18 16:16:24] numpy imported
+[2026-04-18 16:16:25] pandas imported
+[2026-04-18 16:16:25] librosa.feature imported
+[2026-04-18 16:16:25] soundfile imported
+[2026-04-18 16:16:25] pickle imported
+[2026-04-18 16:16:25] Starting sklearn import...
+[2026-04-18 16:16:28] sklearn.naive_bayes imported
+[2026-04-18 16:16:28] Starting analysis for: xc27060.flac
+[2026-04-18 16:16:28] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:16:30] Starting imports...
+[2026-04-18 16:16:30] numpy imported
+[2026-04-18 16:16:31] pandas imported
+[2026-04-18 16:16:31] librosa.feature imported
+[2026-04-18 16:16:31] soundfile imported
+[2026-04-18 16:16:31] pickle imported
+[2026-04-18 16:16:31] Starting sklearn import...
+[2026-04-18 16:16:32] sklearn.naive_bayes imported
+[2026-04-18 16:16:35] Starting analysis for: xc27060.flac
+[2026-04-18 16:16:35] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:16:37] Starting imports...
+[2026-04-18 16:16:37] numpy imported
+[2026-04-18 16:16:38] pandas imported
+[2026-04-18 16:16:38] librosa.feature imported
+[2026-04-18 16:16:38] soundfile imported
+[2026-04-18 16:16:38] pickle imported
+[2026-04-18 16:16:38] Starting sklearn import...
+[2026-04-18 16:16:39] sklearn.naive_bayes imported
+[2026-04-18 16:16:39] Starting analysis for: xc27060.flac
+[2026-04-18 16:16:39] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:16:42] Starting imports...
+[2026-04-18 16:16:42] numpy imported
+[2026-04-18 16:16:42] pandas imported
+[2026-04-18 16:16:42] librosa.feature imported
+[2026-04-18 16:16:42] soundfile imported
+[2026-04-18 16:16:42] pickle imported
+[2026-04-18 16:16:42] Starting sklearn import...
+[2026-04-18 16:16:44] sklearn.naive_bayes imported
+[2026-04-18 16:16:47] Starting analysis for: xc27060.flac
+[2026-04-18 16:16:47] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:16:50] Starting imports...
+[2026-04-18 16:16:50] numpy imported
+[2026-04-18 16:16:51] pandas imported
+[2026-04-18 16:16:51] librosa.feature imported
+[2026-04-18 16:16:51] soundfile imported
+[2026-04-18 16:16:51] pickle imported
+[2026-04-18 16:16:51] Starting sklearn import...
+[2026-04-18 16:16:52] sklearn.naive_bayes imported
+[2026-04-18 16:17:01] Starting analysis for: xc27060.flac
+[2026-04-18 16:17:01] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:17:05] Starting imports...
+[2026-04-18 16:17:05] numpy imported
+[2026-04-18 16:17:06] pandas imported
+[2026-04-18 16:17:06] librosa.feature imported
+[2026-04-18 16:17:06] soundfile imported
+[2026-04-18 16:17:06] pickle imported
+[2026-04-18 16:17:06] Starting sklearn import...
+[2026-04-18 16:17:09] sklearn.naive_bayes imported
+[2026-04-18 16:17:09] Starting analysis for: xc27060.flac
+[2026-04-18 16:17:09] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:17:12] Starting imports...
+[2026-04-18 16:17:13] numpy imported
+[2026-04-18 16:17:13] pandas imported
+[2026-04-18 16:17:13] librosa.feature imported
+[2026-04-18 16:17:13] soundfile imported
+[2026-04-18 16:17:13] pickle imported
+[2026-04-18 16:17:13] Starting sklearn import...
+[2026-04-18 16:17:14] sklearn.naive_bayes imported
+[2026-04-18 16:17:24] Starting analysis for: xc27060.flac
+[2026-04-18 16:17:24] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:17:27] Starting imports...
+[2026-04-18 16:17:27] numpy imported
+[2026-04-18 16:17:28] pandas imported
+[2026-04-18 16:17:28] librosa.feature imported
+[2026-04-18 16:17:28] soundfile imported
+[2026-04-18 16:17:28] pickle imported
+[2026-04-18 16:17:28] Starting sklearn import...
+[2026-04-18 16:17:29] sklearn.naive_bayes imported
+[2026-04-18 16:17:29] Starting analysis for: xc27060.flac
+[2026-04-18 16:17:29] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:17:33] Audio loaded successfully: 1613947 samples at 22050 Hz
+[2026-04-18 16:17:34] Analysis successful for: xc27060.flac
+[2026-04-18 16:18:51] Starting analysis for: xc29766.flac
+[2026-04-18 16:18:51] Starting audio load: uploads\xc29766.flac
+[2026-04-18 16:18:51] Audio loaded successfully: 1169851 samples at 22050 Hz
+[2026-04-18 16:18:53] Analysis successful for: xc29766.flac
+[2026-04-18 16:20:08] Starting analysis for: xc27060.flac
+[2026-04-18 16:20:08] Starting audio load: uploads\xc27060.flac
+[2026-04-18 16:20:08] Audio loaded successfully: 1613947 samples at 22050 Hz
+[2026-04-18 16:20:10] Analysis successful for: xc27060.flac
+[2026-04-18 16:20:28] Starting analysis for: xc42224.flac
+[2026-04-18 16:20:28] Starting audio load: uploads\xc42224.flac
+[2026-04-18 16:20:28] Audio loaded successfully: 596155 samples at 22050 Hz
+[2026-04-18 16:20:29] Analysis successful for: xc42224.flac
+[2026-04-18 16:22:17] Starting analysis for: xc69792.flac
+[2026-04-18 16:22:17] Starting audio load: uploads\xc69792.flac
+[2026-04-18 16:22:17] Audio loaded successfully: 753047 samples at 22050 Hz
+[2026-04-18 16:22:20] Starting imports...
+[2026-04-18 16:22:21] numpy imported
+[2026-04-18 16:22:22] pandas imported
+[2026-04-18 16:22:22] librosa.feature imported
+[2026-04-18 16:22:22] soundfile imported
+[2026-04-18 16:22:22] pickle imported
+[2026-04-18 16:22:22] Starting sklearn import...
+[2026-04-18 16:22:24] sklearn.naive_bayes imported
+[2026-04-18 16:22:24] Starting analysis for: xc69792.flac
+[2026-04-18 16:22:24] Starting audio load: uploads\xc69792.flac
+[2026-04-18 16:22:28] Audio loaded successfully: 753047 samples at 22050 Hz
+[2026-04-18 16:22:29] Analysis successful for: xc69792.flac
+[2026-04-18 16:24:42] Starting analysis for: xc157331.flac
+[2026-04-18 16:24:42] Starting audio load: uploads\xc157331.flac
+[2026-04-18 16:24:42] Audio loaded successfully: 5524843 samples at 22050 Hz
+[2026-04-18 16:24:49] Analysis successful for: xc157331.flac
+[2026-04-18 16:27:08] Starting imports...
+[2026-04-18 16:27:08] numpy imported
+[2026-04-18 16:27:09] pandas imported
+[2026-04-18 16:27:09] librosa.feature imported
+[2026-04-18 16:27:09] soundfile imported
+[2026-04-18 16:27:09] pickle imported
+[2026-04-18 16:27:09] Starting sklearn import...
+[2026-04-18 16:27:11] sklearn.naive_bayes imported
+[2026-04-18 16:27:19] Starting analysis for: xc157331.flac
+[2026-04-18 16:27:19] Starting audio load: uploads\xc157331.flac
+[2026-04-18 16:27:22] Audio loaded successfully: 5524843 samples at 22050 Hz
+[2026-04-18 16:27:27] Analysis successful for: xc157331.flac
+[2026-04-18 16:28:00] Starting imports...
+[2026-04-18 16:28:00] numpy imported
+[2026-04-18 16:28:00] pandas imported
+[2026-04-18 16:28:00] librosa.feature imported
+[2026-04-18 16:28:00] soundfile imported
+[2026-04-18 16:28:00] pickle imported
+[2026-04-18 16:28:00] Starting sklearn import...
+[2026-04-18 16:28:02] sklearn.naive_bayes imported
+[2026-04-18 16:28:03] Starting imports...
+[2026-04-18 16:28:03] numpy imported
+[2026-04-18 16:28:03] pandas imported
+[2026-04-18 16:28:03] librosa.feature imported
+[2026-04-18 16:28:03] soundfile imported
+[2026-04-18 16:28:03] pickle imported
+[2026-04-18 16:28:03] Starting sklearn import...
+[2026-04-18 16:28:05] sklearn.naive_bayes imported
+[2026-04-18 16:38:29] Starting imports...
+[2026-04-18 16:38:29] Starting imports...
+[2026-04-18 16:38:29] numpy imported
+[2026-04-18 16:38:29] numpy imported
+[2026-04-18 16:38:30] pandas imported
+[2026-04-18 16:38:30] librosa.feature imported
+[2026-04-18 16:38:30] soundfile imported
+[2026-04-18 16:38:30] pickle imported
+[2026-04-18 16:38:30] Starting sklearn import...
+[2026-04-18 16:38:30] pandas imported
+[2026-04-18 16:38:30] librosa.feature imported
+[2026-04-18 16:38:30] soundfile imported
+[2026-04-18 16:38:30] pickle imported
+[2026-04-18 16:38:30] Starting sklearn import...
+[2026-04-18 16:38:31] sklearn.naive_bayes imported
+[2026-04-18 16:38:31] sklearn.naive_bayes imported
+[2026-04-18 17:06:44] Starting imports...
+[2026-04-18 17:06:44] Starting imports...
+[2026-04-18 17:06:44] numpy imported
+[2026-04-18 17:06:45] pandas imported
+[2026-04-18 17:06:45] pandas imported
+[2026-04-18 17:06:45] librosa.feature imported
+[2026-04-18 17:06:45] soundfile imported
+[2026-04-18 17:06:45] pickle imported
+[2026-04-18 17:06:45] Starting sklearn import...
+[2026-04-18 17:06:47] sklearn.naive_bayes imported
+[2026-04-18 17:06:47] sklearn.naive_bayes imported
+[2026-04-18 17:11:34] Starting imports...
+[2026-04-18 17:11:34] Starting imports...
+[2026-04-18 17:11:35] numpy imported
+[2026-04-18 17:11:35] numpy imported
+[2026-04-18 17:11:40] pandas imported
+[2026-04-18 17:11:40] librosa.feature imported
+[2026-04-18 17:11:40] soundfile imported
+[2026-04-18 17:11:40] pickle imported
+[2026-04-18 17:11:40] Starting sklearn import...
+[2026-04-18 17:11:40] pandas imported
+[2026-04-18 17:11:40] librosa.feature imported
+[2026-04-18 17:11:41] soundfile imported
+[2026-04-18 17:11:41] pickle imported
+[2026-04-18 17:11:41] Starting sklearn import...
+[2026-04-18 17:11:46] sklearn.naive_bayes imported
+[2026-04-18 17:11:46] sklearn.naive_bayes imported
+[2026-04-18 17:12:10] Starting imports...
+[2026-04-18 17:12:10] Starting imports...
+[2026-04-18 17:12:10] numpy imported
+[2026-04-18 17:12:11] pandas imported
+[2026-04-18 17:12:11] librosa.feature imported
+[2026-04-18 17:12:11] pandas imported
+[2026-04-18 17:12:11] soundfile imported
+[2026-04-18 17:12:11] librosa.feature imported
+[2026-04-18 17:12:11] pickle imported
+[2026-04-18 17:12:11] Starting sklearn import...
+[2026-04-18 17:12:11] soundfile imported
+[2026-04-18 17:12:11] pickle imported
+[2026-04-18 17:12:11] Starting sklearn import...
+[2026-04-18 17:12:13] sklearn.naive_bayes imported
+[2026-04-18 17:12:13] sklearn.naive_bayes imported
+[2026-04-18 17:17:11] Starting imports...
+[2026-04-18 17:17:11] Starting imports...
+[2026-04-18 17:17:11] numpy imported
+[2026-04-18 17:17:11] numpy imported
+[2026-04-18 17:17:13] pandas imported
+[2026-04-18 17:17:13] pandas imported
+[2026-04-18 17:17:13] librosa.feature imported
+[2026-04-18 17:17:13] soundfile imported
+[2026-04-18 17:17:13] soundfile imported
+[2026-04-18 17:17:13] pickle imported
+[2026-04-18 17:17:13] pickle imported
+[2026-04-18 17:17:13] Starting sklearn import...
+[2026-04-18 17:17:13] Starting sklearn import...
+[2026-04-18 17:17:52] Starting imports...
+[2026-04-18 17:17:53] numpy imported
+[2026-04-18 17:17:57] pandas imported
+[2026-04-18 17:17:57] librosa.feature imported
+[2026-04-18 17:17:57] soundfile imported
+[2026-04-18 17:17:57] pickle imported
+[2026-04-18 17:17:57] Starting sklearn import...
+[2026-04-18 17:18:01] sklearn.naive_bayes imported
+[2026-04-18 17:18:05] Starting imports...
+[2026-04-18 17:18:05] numpy imported
+[2026-04-18 17:18:08] pandas imported
+[2026-04-18 17:18:09] librosa.feature imported
+[2026-04-18 17:18:09] soundfile imported
+[2026-04-18 17:18:09] pickle imported
+[2026-04-18 17:18:09] Starting sklearn import...
+[2026-04-18 17:18:20] sklearn.naive_bayes imported
+[2026-04-18 17:18:37] Starting imports...
+[2026-04-18 17:18:38] numpy imported
+[2026-04-18 17:18:40] pandas imported
+[2026-04-18 17:18:40] librosa.feature imported
+[2026-04-18 17:18:40] soundfile imported
+[2026-04-18 17:18:40] pickle imported
+[2026-04-18 17:18:40] Starting sklearn import...
+[2026-04-18 17:18:46] sklearn.naive_bayes imported
+[2026-04-18 17:24:26] Starting imports...
+[2026-04-18 17:24:26] numpy imported
+[2026-04-18 17:24:27] pandas imported
+[2026-04-18 17:24:27] librosa.feature imported
+[2026-04-18 17:24:27] soundfile imported
+[2026-04-18 17:24:27] pickle imported
+[2026-04-18 17:24:27] Starting sklearn import...
+[2026-04-18 17:24:30] sklearn.naive_bayes imported
+[2026-04-18 17:24:32] Starting imports...
+[2026-04-18 17:24:33] numpy imported
+[2026-04-18 17:24:34] pandas imported
+[2026-04-18 17:24:34] librosa.feature imported
+[2026-04-18 17:24:34] soundfile imported
+[2026-04-18 17:24:34] pickle imported
+[2026-04-18 17:24:34] Starting sklearn import...
+[2026-04-18 17:24:37] sklearn.naive_bayes imported
+[2026-04-18 17:34:47] Starting analysis for: xc26789.flac
+[2026-04-18 17:34:47] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:34:53] Starting imports...
+[2026-04-18 17:34:53] Starting imports...
+[2026-04-18 17:34:54] numpy imported
+[2026-04-18 17:34:54] numpy imported
+[2026-04-18 17:34:56] pandas imported
+[2026-04-18 17:34:56] pandas imported
+[2026-04-18 17:34:56] librosa.feature imported
+[2026-04-18 17:34:56] librosa.feature imported
+[2026-04-18 17:34:56] soundfile imported
+[2026-04-18 17:34:56] soundfile imported
+[2026-04-18 17:34:56] pickle imported
+[2026-04-18 17:34:56] Starting sklearn import...
+[2026-04-18 17:34:56] Starting sklearn import...
+[2026-04-18 17:35:00] sklearn.naive_bayes imported
+[2026-04-18 17:35:00] sklearn.naive_bayes imported
+[2026-04-18 17:35:00] Starting analysis for: xc26789.flac
+[2026-04-18 17:35:00] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:35:08] Starting imports...
+[2026-04-18 17:35:08] Starting imports...
+[2026-04-18 17:35:08] numpy imported
+[2026-04-18 17:35:08] numpy imported
+[2026-04-18 17:35:10] pandas imported
+[2026-04-18 17:35:10] pandas imported
+[2026-04-18 17:35:10] librosa.feature imported
+[2026-04-18 17:35:10] librosa.feature imported
+[2026-04-18 17:35:10] soundfile imported
+[2026-04-18 17:35:10] pickle imported
+[2026-04-18 17:35:10] Starting sklearn import...
+[2026-04-18 17:35:10] soundfile imported
+[2026-04-18 17:35:10] pickle imported
+[2026-04-18 17:35:10] Starting sklearn import...
+[2026-04-18 17:35:14] sklearn.naive_bayes imported
+[2026-04-18 17:35:14] sklearn.naive_bayes imported
+[2026-04-18 17:35:14] Starting analysis for: xc26789.flac
+[2026-04-18 17:35:14] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:35:20] Starting imports...
+[2026-04-18 17:35:20] Starting imports...
+[2026-04-18 17:35:20] numpy imported
+[2026-04-18 17:35:20] numpy imported
+[2026-04-18 17:35:22] pandas imported
+[2026-04-18 17:35:22] librosa.feature imported
+[2026-04-18 17:35:22] soundfile imported
+[2026-04-18 17:35:22] pickle imported
+[2026-04-18 17:35:22] Starting sklearn import...
+[2026-04-18 17:35:22] pandas imported
+[2026-04-18 17:35:22] librosa.feature imported
+[2026-04-18 17:35:22] soundfile imported
+[2026-04-18 17:35:22] pickle imported
+[2026-04-18 17:35:22] Starting sklearn import...
+[2026-04-18 17:35:25] sklearn.naive_bayes imported
+[2026-04-18 17:35:26] sklearn.naive_bayes imported
+[2026-04-18 17:35:26] Starting analysis for: xc26789.flac
+[2026-04-18 17:35:26] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:35:30] Starting imports...
+[2026-04-18 17:35:31] Starting imports...
+[2026-04-18 17:35:31] numpy imported
+[2026-04-18 17:35:31] numpy imported
+[2026-04-18 17:35:32] pandas imported
+[2026-04-18 17:35:32] librosa.feature imported
+[2026-04-18 17:35:32] soundfile imported
+[2026-04-18 17:35:32] pickle imported
+[2026-04-18 17:35:32] Starting sklearn import...
+[2026-04-18 17:35:33] pandas imported
+[2026-04-18 17:35:33] librosa.feature imported
+[2026-04-18 17:35:33] soundfile imported
+[2026-04-18 17:35:33] pickle imported
+[2026-04-18 17:35:33] Starting sklearn import...
+[2026-04-18 17:35:36] sklearn.naive_bayes imported
+[2026-04-18 17:35:36] sklearn.naive_bayes imported
+[2026-04-18 17:35:45] Starting analysis for: xc26789.flac
+[2026-04-18 17:35:45] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:35:52] Starting imports...
+[2026-04-18 17:35:52] Starting imports...
+[2026-04-18 17:35:52] numpy imported
+[2026-04-18 17:35:52] numpy imported
+[2026-04-18 17:35:54] pandas imported
+[2026-04-18 17:35:54] librosa.feature imported
+[2026-04-18 17:35:54] soundfile imported
+[2026-04-18 17:35:54] pickle imported
+[2026-04-18 17:35:54] Starting sklearn import...
+[2026-04-18 17:35:54] pandas imported
+[2026-04-18 17:35:54] librosa.feature imported
+[2026-04-18 17:35:54] soundfile imported
+[2026-04-18 17:35:54] pickle imported
+[2026-04-18 17:35:54] Starting sklearn import...
+[2026-04-18 17:35:58] sklearn.naive_bayes imported
+[2026-04-18 17:35:58] sklearn.naive_bayes imported
+[2026-04-18 17:35:58] Starting analysis for: xc26789.flac
+[2026-04-18 17:35:58] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:36:05] Starting imports...
+[2026-04-18 17:36:05] Starting imports...
+[2026-04-18 17:36:05] numpy imported
+[2026-04-18 17:36:05] numpy imported
+[2026-04-18 17:36:07] pandas imported
+[2026-04-18 17:36:07] librosa.feature imported
+[2026-04-18 17:36:07] soundfile imported
+[2026-04-18 17:36:07] pickle imported
+[2026-04-18 17:36:07] Starting sklearn import...
+[2026-04-18 17:36:08] pandas imported
+[2026-04-18 17:36:08] librosa.feature imported
+[2026-04-18 17:36:08] soundfile imported
+[2026-04-18 17:36:08] pickle imported
+[2026-04-18 17:36:08] Starting sklearn import...
+[2026-04-18 17:36:12] sklearn.naive_bayes imported
+[2026-04-18 17:36:12] sklearn.naive_bayes imported
+[2026-04-18 17:36:12] Starting analysis for: xc26789.flac
+[2026-04-18 17:36:12] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:36:19] Starting imports...
+[2026-04-18 17:36:19] Starting imports...
+[2026-04-18 17:36:19] numpy imported
+[2026-04-18 17:36:19] numpy imported
+[2026-04-18 17:36:21] pandas imported
+[2026-04-18 17:36:21] librosa.feature imported
+[2026-04-18 17:36:21] soundfile imported
+[2026-04-18 17:36:21] pickle imported
+[2026-04-18 17:36:21] Starting sklearn import...
+[2026-04-18 17:36:21] pandas imported
+[2026-04-18 17:36:21] librosa.feature imported
+[2026-04-18 17:36:21] soundfile imported
+[2026-04-18 17:36:21] pickle imported
+[2026-04-18 17:36:21] Starting sklearn import...
+[2026-04-18 17:36:25] sklearn.naive_bayes imported
+[2026-04-18 17:36:25] sklearn.naive_bayes imported
+[2026-04-18 17:36:26] Starting analysis for: xc26789.flac
+[2026-04-18 17:36:26] Starting audio load: uploads\xc26789.flac
+[2026-04-18 17:36:33] Starting imports...
+[2026-04-18 17:36:33] Starting imports...
+[2026-04-18 17:36:33] numpy imported
+[2026-04-18 17:36:33] numpy imported
+[2026-04-18 17:36:35] pandas imported
+[2026-04-18 17:36:35] librosa.feature imported
+[2026-04-18 17:36:35] soundfile imported
+[2026-04-18 17:36:35] pickle imported
+[2026-04-18 17:36:35] Starting sklearn import...
+[2026-04-18 17:36:35] pandas imported
+[2026-04-18 17:36:35] librosa.feature imported
+[2026-04-18 17:36:35] soundfile imported
+[2026-04-18 17:36:36] pickle imported
+[2026-04-18 17:36:36] Starting sklearn import...
+[2026-04-18 17:36:40] sklearn.naive_bayes imported
+[2026-04-18 17:36:40] sklearn.naive_bayes imported
+[2026-04-18 17:40:42] Starting analysis for: xc26578.flac
+[2026-04-18 17:40:42] Starting audio load: uploads\xc26578.flac
+[2026-04-18 17:40:50] Starting imports...
+[2026-04-18 17:40:50] Starting imports...
+[2026-04-18 17:40:50] numpy imported
+[2026-04-18 17:40:51] numpy imported
+[2026-04-18 17:40:52] pandas imported
+[2026-04-18 17:40:52] librosa.feature imported
+[2026-04-18 17:40:52] soundfile imported
+[2026-04-18 17:40:52] pickle imported
+[2026-04-18 17:40:52] Starting sklearn import...
+[2026-04-18 17:40:52] pandas imported
+[2026-04-18 17:40:53] librosa.feature imported
+[2026-04-18 17:40:53] soundfile imported
+[2026-04-18 17:40:53] pickle imported
+[2026-04-18 17:40:53] Starting sklearn import...
+[2026-04-18 17:40:57] sklearn.naive_bayes imported
+[2026-04-18 17:40:57] sklearn.naive_bayes imported
+[2026-04-18 17:40:57] Starting analysis for: xc26578.flac
+[2026-04-18 17:40:57] Starting audio load: uploads\xc26578.flac
+[2026-04-18 17:41:05] Audio loaded successfully: 637632 samples at 22050 Hz
+[2026-04-18 17:41:08] Analysis successful for: xc26578.flac
+[2026-04-20 14:00:16] Starting analysis for: xc27080.flac
+[2026-04-20 14:00:16] Starting audio load: uploads\xc27080.flac
+[2026-04-20 14:00:16] Audio loaded successfully: 639931 samples at 22050 Hz
+[2026-04-20 14:00:17] Analysis successful for: xc27080.flac
+[2026-04-20 14:18:47] Starting imports...
+[2026-04-20 14:18:47] Starting imports...
+[2026-04-20 14:18:48] numpy imported
+[2026-04-20 14:18:48] numpy imported
+[2026-04-20 14:18:50] pandas imported
+[2026-04-20 14:18:50] pandas imported
+[2026-04-20 14:18:50] librosa.feature imported
+[2026-04-20 14:18:50] soundfile imported
+[2026-04-20 14:18:50] pickle imported
+[2026-04-20 14:18:50] Starting sklearn import...
+[2026-04-20 14:18:50] soundfile imported
+[2026-04-20 14:18:50] pickle imported
+[2026-04-20 14:18:50] Starting sklearn import...
+[2026-04-20 14:18:57] sklearn.naive_bayes imported
+[2026-04-20 14:18:57] sklearn.naive_bayes imported
+[2026-04-20 14:19:23] Starting imports...
+[2026-04-20 14:19:23] Starting imports...
+[2026-04-20 14:19:23] numpy imported
+[2026-04-20 14:19:23] numpy imported
+[2026-04-20 14:19:25] pandas imported
+[2026-04-20 14:19:25] librosa.feature imported
+[2026-04-20 14:19:25] librosa.feature imported
+[2026-04-20 14:19:25] soundfile imported
+[2026-04-20 14:19:25] soundfile imported
+[2026-04-20 14:19:25] pickle imported
+[2026-04-20 14:19:25] pickle imported
+[2026-04-20 14:19:25] Starting sklearn import...
+[2026-04-20 14:19:25] Starting sklearn import...
+[2026-04-20 14:19:29] sklearn.naive_bayes imported
+[2026-04-20 14:19:29] sklearn.naive_bayes imported
+[2026-04-20 15:05:35] Starting imports...
+[2026-04-20 15:05:35] Starting imports...
+[2026-04-20 15:05:35] numpy imported
+[2026-04-20 15:05:35] numpy imported
+[2026-04-20 15:05:37] pandas imported
+[2026-04-20 15:05:37] librosa.feature imported
+[2026-04-20 15:05:37] soundfile imported
+[2026-04-20 15:05:37] pickle imported
+[2026-04-20 15:05:37] Starting sklearn import...
+[2026-04-20 15:05:37] pandas imported
+[2026-04-20 15:05:37] librosa.feature imported
+[2026-04-20 15:05:37] soundfile imported
+[2026-04-20 15:05:37] pickle imported
+[2026-04-20 15:05:37] Starting sklearn import...
+[2026-04-20 15:05:40] sklearn.naive_bayes imported
+[2026-04-20 15:05:40] sklearn.naive_bayes imported
+[2026-04-20 15:20:24] Starting imports...
+[2026-04-20 15:20:24] numpy imported
+[2026-04-20 15:20:26] pandas imported
+[2026-04-20 15:20:26] librosa.feature imported
+[2026-04-20 15:20:26] soundfile imported
+[2026-04-20 15:20:26] pickle imported
+[2026-04-20 15:20:26] Starting sklearn import...
+[2026-04-20 15:20:30] sklearn.naive_bayes imported
+[2026-04-20 15:20:34] Starting imports...
+[2026-04-20 15:20:34] numpy imported
+[2026-04-20 15:20:36] pandas imported
+[2026-04-20 15:20:36] librosa.feature imported
+[2026-04-20 15:20:36] soundfile imported
+[2026-04-20 15:20:36] pickle imported
+[2026-04-20 15:20:36] Starting sklearn import...
+[2026-04-20 15:20:41] sklearn.naive_bayes imported
+[2026-04-20 15:21:10] Starting analysis for: xc30614.flac
+[2026-04-20 15:21:10] Starting audio load: uploads\xc30614.flac
+[2026-04-20 15:21:16] Starting imports...
+[2026-04-20 15:21:16] numpy imported
+[2026-04-20 15:21:18] pandas imported
+[2026-04-20 15:21:18] librosa.feature imported
+[2026-04-20 15:21:18] soundfile imported
+[2026-04-20 15:21:18] pickle imported
+[2026-04-20 15:21:18] Starting sklearn import...
+[2026-04-20 15:21:22] sklearn.naive_bayes imported
+[2026-04-20 15:21:22] Starting analysis for: xc30614.flac
+[2026-04-20 15:21:22] Starting audio load: uploads\xc30614.flac
+[2026-04-20 15:21:27] Starting imports...
+[2026-04-20 15:21:27] numpy imported
+[2026-04-20 15:21:29] pandas imported
+[2026-04-20 15:21:29] librosa.feature imported
+[2026-04-20 15:21:29] soundfile imported
+[2026-04-20 15:21:29] pickle imported
+[2026-04-20 15:21:29] Starting sklearn import...
+[2026-04-20 15:21:33] sklearn.naive_bayes imported
+[2026-04-20 15:21:33] Starting analysis for: xc30614.flac
+[2026-04-20 15:21:33] Starting audio load: uploads\xc30614.flac
+[2026-04-20 15:21:40] Starting imports...
+[2026-04-20 15:21:40] numpy imported
+[2026-04-20 15:21:42] pandas imported
+[2026-04-20 15:21:42] librosa.feature imported
+[2026-04-20 15:21:42] soundfile imported
+[2026-04-20 15:21:42] pickle imported
+[2026-04-20 15:21:42] Starting sklearn import...
+[2026-04-20 15:21:46] sklearn.naive_bayes imported
+[2026-04-20 15:21:46] Starting analysis for: xc27039.flac
+[2026-04-20 15:21:46] Starting audio load: uploads\xc27039.flac
+[2026-04-20 15:21:51] Starting imports...
+[2026-04-20 15:21:52] numpy imported
+[2026-04-20 15:21:54] pandas imported
+[2026-04-20 15:21:54] librosa.feature imported
+[2026-04-20 15:21:54] soundfile imported
+[2026-04-20 15:21:54] pickle imported
+[2026-04-20 15:21:54] Starting sklearn import...
+[2026-04-20 15:21:57] sklearn.naive_bayes imported
+[2026-04-20 15:21:58] Starting analysis for: xc27039.flac
+[2026-04-20 15:21:58] Starting audio load: uploads\xc27039.flac
+[2026-04-20 15:22:05] Starting imports...
+[2026-04-20 15:22:05] numpy imported
+[2026-04-20 15:22:07] pandas imported
+[2026-04-20 15:22:07] librosa.feature imported
+[2026-04-20 15:22:07] soundfile imported
+[2026-04-20 15:22:07] pickle imported
+[2026-04-20 15:22:07] Starting sklearn import...
+[2026-04-20 15:22:11] sklearn.naive_bayes imported
+[2026-04-20 15:22:11] Starting analysis for: xc27039.flac
+[2026-04-20 15:22:11] Starting audio load: uploads\xc27039.flac
+[2026-04-20 15:22:18] Starting imports...
+[2026-04-20 15:22:19] numpy imported
+[2026-04-20 15:22:21] pandas imported
+[2026-04-20 15:22:21] librosa.feature imported
+[2026-04-20 15:22:21] soundfile imported
+[2026-04-20 15:22:21] pickle imported
+[2026-04-20 15:22:21] Starting sklearn import...
+[2026-04-20 15:22:25] sklearn.naive_bayes imported
+[2026-04-20 15:22:39] Starting analysis for: xc25754.flac
+[2026-04-20 15:22:39] Starting audio load: uploads\xc25754.flac
+[2026-04-20 15:22:47] Starting imports...
+[2026-04-20 15:22:47] numpy imported
+[2026-04-20 15:22:49] pandas imported
+[2026-04-20 15:22:49] librosa.feature imported
+[2026-04-20 15:22:49] soundfile imported
+[2026-04-20 15:22:49] pickle imported
+[2026-04-20 15:22:49] Starting sklearn import...
+[2026-04-20 15:22:53] sklearn.naive_bayes imported
+[2026-04-20 15:22:53] Starting analysis for: xc25754.flac
+[2026-04-20 15:22:53] Starting audio load: uploads\xc25754.flac
+[2026-04-20 15:23:00] Starting imports...
+[2026-04-20 15:23:00] numpy imported
+[2026-04-20 15:23:02] pandas imported
+[2026-04-20 15:23:02] librosa.feature imported
+[2026-04-20 15:23:02] soundfile imported
+[2026-04-20 15:23:02] pickle imported
+[2026-04-20 15:23:02] Starting sklearn import...
+[2026-04-20 15:23:05] sklearn.naive_bayes imported
+[2026-04-20 15:23:19] Starting analysis for: xc25754.flac
+[2026-04-20 15:23:19] Starting audio load: uploads\xc25754.flac
+[2026-04-20 15:23:27] Audio loaded successfully: 844992 samples at 22050 Hz
+[2026-04-20 15:23:29] Analysis successful for: xc25754.flac
+[2026-04-20 15:23:29] SUCCESS: Saved classification to DB for user 1: xc25754.flac

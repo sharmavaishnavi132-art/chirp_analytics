@@ -31,7 +31,14 @@
         .alert { padding: 10px; text-align: center; color: white; font-weight: 600; font-size: 0.9rem; border-radius: 4px; margin: 0 10%; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
         .alert-success { background: #2a9d8f; }
         .alert-error { background: #e63946; }
+        .glass {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
     </style>
+    {% block css %}{% endblock %}
 </head>
 <body>
     <nav>

@@ -1,194 +1,414 @@
 {% extends "layout.html" %}
-{% block content %}
 
+{% block title %}Dashboard | Chirps AI{% endblock %}
+
+{% block css %}
 <style>
-    .dashboard-wrapper {
-        min-height: 100vh;
-        background: #fdfaf7;
-        padding-top: 120px;
-        padding-bottom: 80px;
-    }
+/* ==========================================================================
+   Premium Dashboard CSS (Light Theme)
+   ========================================================================== */
+.dashboard-page {
+    padding: 7rem 5% 4rem;
+    max-width: 1250px;
+    margin: 0 auto;
+    width: 100%;
+    min-height: 100vh;
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    background: radial-gradient(circle at top left, rgba(200, 141, 82, 0.03), transparent 40%),
+                radial-gradient(circle at bottom right, rgba(26, 42, 29, 0.03), transparent 40%);
+}
 
-    .container {
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 0 20px;
-        display: grid;
-        grid-template-columns: 1.8fr 1.2fr;
-        gap: 30px;
-    }
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 3rem;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding-bottom: 1.5rem;
+}
 
-    /* BOLDER HEADER */
-    .dashboard-header {
-        grid-column: span 2;
-        margin-bottom: 50px;
-        border-left: 8px solid #c88d52; /* Strong Gold Accent */
-        padding-left: 25px;
-    }
+.dashboard-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.5px;
+}
 
-    .dashboard-header h1 {
-        font-family: 'Playfair Display', serif;
-        font-size: 4rem; /* Extra Large */
-        font-weight: 900;
-        color: #1a2a1d;
-        margin: 0;
-        text-transform: uppercase;
-        letter-spacing: -2px;
-    }
+.dashboard-subtitle {
+    color: #555;
+    font-size: 1.05rem;
+}
 
-    /* SOLID PANEL CARDS */
-    .panel-card {
-        background: white;
-        border-radius: 20px;
-        padding: 45px;
-        box-shadow: 0 20px 60px rgba(26, 42, 29, 0.08); /* Stronger Shadow */
-        border: 1px solid rgba(200, 141, 82, 0.1);
-        position: relative;
-        overflow: hidden;
-    }
+.btn-new {
+    background: linear-gradient(135deg, var(--gold), #b07a42);
+    color: white;
+    padding: 0.85rem 1.8rem;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(200, 141, 82, 0.3);
+}
 
-    /* UPLOAD AREA - SOLID & EYE-CATCHING */
-    .upload-box {
-        border: 3px dashed #c88d52; /* Thicker Border */
-        background: #fffcf9;
-        border-radius: 15px;
-        padding: 80px 20px; /* More Padding */
-        text-align: center;
-        cursor: pointer;
-        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-        margin-top: 25px;
-    }
+.btn-new:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(200, 141, 82, 0.4);
+    color: white;
+}
 
-    .upload-box:hover { 
-        background: #f7eee4; 
-        border-style: solid;
-        transform: translateY(-5px);
-    }
+.btn-new span {
+    font-size: 1.2rem;
+    font-weight: 300;
+    line-height: 1;
+}
 
-    .btn-analyze {
-        width: 100%;
-        background: #1a2a1d; /* Solid Dark Green */
-        color: white;
-        border: none;
-        padding: 22px;
-        border-radius: 12px;
-        font-weight: 800;
-        font-size: 1.1rem;
-        letter-spacing: 2px;
-        cursor: pointer;
-        margin-top: 30px;
-        transition: 0.3s;
-        box-shadow: 0 10px 20px rgba(26, 42, 29, 0.2);
-    }
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3.5rem;
+}
 
-    .btn-analyze:hover { 
-        background: #c88d52; 
-        box-shadow: 0 15px 30px rgba(200, 141, 82, 0.3);
-    }
+.stat-card {
+    background: rgba(255,255,255,0.8);
+    padding: 2.2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.8rem;
+    box-shadow: 0 10px 30px rgba(26, 42, 29, 0.06);
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.5);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
 
-    /* STATS & PROGRESS */
-    .progress-container { margin-top: 30px; }
-    .progress-label {
-        display: flex;
-        justify-content: space-between;
-        font-weight: 700;
-        margin-bottom: 10px;
-        color: #1a2a1d;
-    }
-    .progress-bar-bg { background: #f0f0f0; height: 12px; border-radius: 20px; }
-    .progress-fill { height: 100%; border-radius: 20px; }
+.stat-card:hover {
+    transform: translateY(-5px);
+}
 
-    .tag-gold {
-        color: #c88d52;
-        font-weight: 800;
-        text-transform: uppercase;
-        letter-spacing: 4px;
-        font-size: 0.8rem;
-    }
+.stat-card::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 6px;
+    background: linear-gradient(to bottom, var(--forest), var(--gold));
+    border-radius: 16px 0 0 16px;
+}
 
-    .status-badge {
-        background: #1a2a1d;
-        color: #fff;
-        padding: 8px 15px;
-        border-radius: 0 0 0 15px;
-        font-size: 0.7rem;
-        font-weight: 700;
-        position: absolute;
-        top: 0;
-        right: 0;
-    }
+.stat-icon {
+    font-size: 2.5rem;
+    filter: drop-shadow(0 4px 6px rgba(200,141,82,0.2));
+    background: rgba(200,141,82,0.1);
+    width: 70px; height: 70px;
+    display: flex; justify-content: center; align-items: center;
+    border-radius: 50%;
+}
+
+.stat-info {
+    flex: 1;
+}
+
+.stat-value {
+    font-size: 2.6rem;
+    font-weight: 800;
+    color: var(--forest);
+    margin-bottom: 0.2rem;
+    line-height: 1;
+    font-family: 'Playfair Display', serif;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.section-heading {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: var(--forest);
+    margin-bottom: 1.8rem;
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+}
+
+.section-heading span {
+    font-size: 1.5rem;
+}
+
+.species-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.species-card {
+    background: #fff;
+    border: 1px solid rgba(26,42,29,0.05);
+    border-radius: 12px;
+    padding: 1.8rem;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    transition: all 0.3s ease;
+    display: flex; flex-direction: column; justify-content: center;
+}
+
+.species-card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transform: translateY(-3px);
+    border-color: rgba(200,141,82,0.3);
+}
+
+.species-name {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--forest);
+    margin-bottom: 0.8rem;
+    border-bottom: 1px dashed rgba(0,0,0,0.1);
+    padding-bottom: 0.8rem;
+}
+
+.species-count {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: var(--gold);
+    line-height: 1;
+}
+
+.history-card {
+    background: rgba(255,255,255,0.9);
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(26, 42, 29, 0.06);
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.5);
+}
+
+.table-responsive {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding: 1.5rem;
+    background: rgba(244, 247, 244, 0.5);
+    color: var(--forest);
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid rgba(0,0,0,0.05);
+    letter-spacing: 1px;
+}
+
+td {
+    padding: 1.5rem;
+    border-bottom: 1px solid rgba(0,0,0,0.03);
+    color: #444;
+    transition: background 0.2s ease;
+}
+
+tr:hover td {
+    background: rgba(200, 141, 82, 0.02);
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+.badge {
+    display: inline-block;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, rgba(200, 141, 82, 0.15), rgba(200, 141, 82, 0.05));
+    color: #b07a42;
+    border: 1px solid rgba(200, 141, 82, 0.2);
+}
+
+.conf-cell {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.conf-value {
+    font-weight: 700;
+    width: 55px;
+    color: var(--forest);
+    font-size: 0.95rem;
+}
+
+.conf-track {
+    width: 100px;
+    height: 8px;
+    background: rgba(0,0,0,0.05);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.conf-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #d4a373, var(--gold));
+    border-radius: 4px;
+}
+
+.date-time {
+    color: #888;
+    font-size: 0.85rem;
+    margin-top: 0.4rem;
+    font-weight: 500;
+}
+
+.filename {
+    font-family: 'Inter', monospace;
+    color: #555;
+    background: rgba(0,0,0,0.03);
+    padding: 0.4rem 0.8rem;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.empty-state {
+    text-align: center;
+    padding: 5rem 2rem;
+    background: rgba(255,255,255,0.5);
+}
+
+.empty-icon {
+    font-size: 3.5rem;
+    margin-bottom: 1.5rem;
+    opacity: 0.8;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
 </style>
+{% endblock %}
 
-<div class="dashboard-wrapper">
-    <div class="container">
-        
-        <header class="dashboard-header">
-            <span class="tag-gold">Internal Access Only</span>
-            <h1>DASHBOARD</h1>
-            <p style="color: #444; font-size: 1.2rem; font-weight: 500;">
-                Welcome, <strong>{{ user_name if user_name else "Researcher" }}</strong>. Ready for high-precision bio-acoustic mapping.
-            </p>
-        </header>
-
-        <div class="panel-card">
-            <div class="status-badge">ENGINE ACTIVE</div>
-            <h2 style="font-family: 'Playfair Display'; font-size: 2.2rem; color: #1a2a1d;">Run New Analysis</h2>
-            <p style="color: #666;">Drop your .wav or .mp3 files here to start the classification engine.</p>
-            
-            <form action="/analyze" method="POST" enctype="multipart/form-data">
-                <input type="file" name="audio_file" accept="audio/*" id="audio-input" style="display: none;">
-                <label for="audio-input">
-                    <div class="upload-box" id="drop-zone">
-                        <div style="font-size: 4rem; margin-bottom: 20px;">🔊</div>
-                        <span style="color: #1a2a1d; font-weight: 800; font-size: 1.2rem; text-transform: uppercase;">Upload Field Recording</span>
-                        <p id="file-name" style="margin-top: 20px; font-weight: 700; color: #c88d52; font-size: 1rem; display: none;"></p>
-                    </div>
-                </label>
-                <button type="submit" class="btn-analyze">INITIATE CLASSIFICATION</button>
-            </form>
+{% block content %}
+<div class="dashboard-page">
+    <div class="dashboard-header">
+        <div>
+            <h1 class="dashboard-title">Dashboard Overview</h1>
+            <p class="dashboard-subtitle">Welcome back, <strong>{{ session.get('user_name', 'Explorer') }}</strong>. Track your bird classification history.</p>
         </div>
+        <a href="{{ url_for('classification') }}" class="btn-new">
+            <span>+</span> New Analysis
+        </a>
+    </div>
 
-        <div class="panel-card" style="border-top: 10px solid #1a2a1d;">
-            <h2 style="font-family: 'Playfair Display'; font-size: 1.8rem; color: #1a2a1d;">Regional Trends</h2>
-            
-            <div class="progress-container">
-                <div class="progress-label"><span>Himalayan Belt</span><span>78%</span></div>
-                <div class="progress-bar-bg"><div class="progress-fill" style="background: #2e7d32; width: 78%;"></div></div>
+    <!-- Stats Overview -->
+    <div class="stats-grid">
+        <div class="stat-card glass">
+            <div class="stat-icon">📊</div>
+            <div class="stat-info">
+                <div class="stat-value">{{ total_count|default(0) }}</div>
+                <div class="stat-label">Total Analyzed</div>
             </div>
-
-            <div class="progress-container">
-                <div class="progress-label"><span>Western Ghats</span><span>42%</span></div>
-                <div class="progress-bar-bg"><div class="progress-fill" style="background: #c62828; width: 42%;"></div></div>
-            </div>
-
-            <div class="progress-container">
-                <div class="progress-label"><span>Central Forests</span><span>65%</span></div>
-                <div class="progress-bar-bg"><div class="progress-fill" style="background: #c88d52; width: 65%;"></div></div>
-            </div>
-
-            <div style="margin-top: 50px; padding: 25px; background: #1a2a1d; border-radius: 12px; color: white;">
-                <h4 style="color: #c88d52; margin-top: 0; letter-spacing: 1px;">SYSTEM LOG</h4>
-                <p style="font-size: 0.85rem; opacity: 0.8; margin-bottom: 0;">Model v2.1 successfully loaded with 94.2% validation accuracy for 88+ species.</p>
-            </div>
-            
-            <a href="/logout" style="display: block; text-align: center; margin-top: 35px; color: #c62828; font-weight: 800; text-decoration: none; font-size: 0.8rem; letter-spacing: 1px;">
-                LOGOUT SESSION
-            </a>
         </div>
+        <div class="stat-card glass">
+            <div class="stat-icon">🐦</div>
+            <div class="stat-info">
+                <div class="stat-value">{{ unique_species|default(0) }}</div>
+                <div class="stat-label">Unique Species</div>
+            </div>
+        </div>
+        <div class="stat-card glass">
+            <div class="stat-icon">🎯</div>
+            <div class="stat-info">
+                <div class="stat-value">{{ (avg_confidence|default(0))|round(1) }}%</div>
+                <div class="stat-label">Avg. Confidence</div>
+            </div>
+        </div>
+    </div>
 
+    <!-- Species Distribution -->
+    <h2 class="section-heading"><span>🧬</span> Species Discovered</h2>
+    {% if species_counts %}
+    <div class="species-grid">
+        {% for species, count in species_counts.items() %}
+        <div class="species-card">
+            <div class="species-name">{{ species }}</div>
+            <div class="species-count">{{ count }}</div>
+        </div>
+        {% endfor %}
+    </div>
+    {% else %}
+    <div class="glass empty-state" style="margin-bottom: 3rem; border-radius: var(--radius-lg);">
+        <div class="empty-icon">🌱</div>
+        <h3 style="margin-bottom: 0.5rem;">No species data yet</h3>
+        <p style="color: var(--text-muted);">Start predicting bird calls to build your collection.</p>
+    </div>
+    {% endif %}
+
+    <!-- History Table -->
+    <h2 class="section-heading"><span>📋</span> Recent Classifications</h2>
+    <div class="history-card glass">
+        {% if classifications %}
+        <div class="table-responsive">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Date</th>
+                        <th>File</th>
+                        <th>Identified As</th>
+                        <th>Confidence</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for c in classifications %}
+                    <tr>
+                        <td>
+                            <div>{{ c.timestamp.strftime('%b %d, %Y') if c.timestamp else 'N/A' }}</div>
+                            <div class="date-time">{{ c.timestamp.strftime('%I:%M %p') if c.timestamp else '' }}</div>
+                        </td>
+                        <td><span class="filename">{{ c.filename }}</span></td>
+                        <td><span class="badge">{{ c.predicted_species }}</span></td>
+                        <td>
+                            <div class="conf-cell">
+                                <span class="conf-value">{{ c.confidence|round(1) }}%</span>
+                                <div class="conf-track">
+                                    <div class="conf-fill" style="width: {{ c.confidence }}%;"></div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+        <div class="empty-state">
+            <div class="empty-icon">📁</div>
+            <h3 style="margin-bottom: 0.5rem;">No history found</h3>
+            <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Upload an audio file to see your history here.</p>
+            <a href="{{ url_for('classification') }}" class="btn-new">Get Started</a>
+        </div>
+        {% endif %}
     </div>
 </div>
-
-<script>
-    document.getElementById('audio-input').onchange = function () {
-        if (this.files.length > 0) {
-            const fileNameDisplay = document.getElementById('file-name');
-            fileNameDisplay.style.display = "block";
-            fileNameDisplay.innerHTML = "SELECTED: " + this.files[0].name.toUpperCase();
-            document.getElementById('drop-zone').style.borderColor = "#1a2a1d";
-            document.getElementById('drop-zone').style.background = "#fff";
-        }
-    };
-</script>
-
 {% endblock %}

@@ -1,0 +1,440 @@
+{% extends "layout.html" %}
+
+{% block title %}Identify Species | Chirps AI{% endblock %}
+
+{% block css %}
+<style>
+    /* ==========================================================================
+   Premium Bird Classification CSS (Light Theme)
+   ========================================================================== */
+    .classification-page {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 6rem 1rem 3rem;
+        min-height: calc(100vh - 80px);
+        background: linear-gradient(135deg, rgba(244, 247, 244, 0.4) 0%, rgba(200, 141, 82, 0.05) 100%);
+    }
+
+    .auth-card {
+        width: 100%;
+        max-width: 650px;
+        padding: 3.5rem;
+        text-align: center;
+        border-radius: 16px;
+        box-shadow: 0 20px 50px rgba(26, 42, 29, 0.12), 0 0 0 1px rgba(255,255,255,0.6) inset;
+        border-top: 5px solid var(--gold);
+        animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .auth-card::before {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; width: 100%; height: 100%;
+        background: radial-gradient(circle at top right, rgba(200,141,82,0.05), transparent 50%);
+        pointer-events: none;
+    }
+
+    .page-title {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.6rem;
+        color: var(--forest);
+        margin-bottom: 0.5rem;
+        letter-spacing: -0.5px;
+    }
+
+    .page-subtitle {
+        color: #555;
+        font-size: 1.05rem;
+        margin-bottom: 2.5rem;
+        line-height: 1.6;
+    }
+
+    .upload-dropzone {
+        border: 2px dashed rgba(200, 141, 82, 0.4);
+        border-radius: 12px;
+        padding: 3.5rem 2rem;
+        cursor: pointer;
+        transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        background: rgba(255,255,255,0.6);
+        margin-bottom: 2rem;
+        position: relative;
+    }
+
+    .upload-dropzone:hover,
+    .upload-dropzone.dragover {
+        border-color: var(--gold);
+        background: #fff;
+        box-shadow: 0 10px 30px rgba(200, 141, 82, 0.15);
+        transform: translateY(-2px);
+    }
+
+    .upload-icon {
+        font-size: 3.5rem;
+        margin-bottom: 1.2rem;
+        display: block;
+        animation: float 3s ease-in-out infinite;
+        filter: drop-shadow(0 4px 8px rgba(0,0,0,0.1));
+    }
+
+    .upload-text {
+        font-size: 1.3rem;
+        font-weight: 700;
+        color: var(--forest);
+        margin-bottom: 0.5rem;
+    }
+
+    .upload-hint {
+        color: #777;
+        font-size: 0.9rem;
+    }
+
+    #fileName {
+        margin-top: 1rem;
+        font-weight: 600;
+        color: var(--gold);
+        font-size: 0.95rem;
+    }
+
+    .btn-submit {
+        width: 100%;
+        padding: 1.1rem;
+        border: none;
+        border-radius: 8px;
+        background: linear-gradient(135deg, var(--forest), #2c4431);
+        color: white;
+        font-family: 'Inter', sans-serif;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-bottom: 2rem;
+        letter-spacing: 1px;
+        box-shadow: 0 4px 15px rgba(26, 42, 29, 0.2);
+    }
+
+    .btn-submit:hover {
+        background: linear-gradient(135deg, #121c13, var(--forest));
+        transform: translateY(-3px);
+        box-shadow: 0 8px 25px rgba(26, 42, 29, 0.3);
+    }
+
+    .results-wrapper {
+        margin-top: 1.5rem;
+        padding-top: 2.5rem;
+        border-top: 1px solid rgba(0,0,0,0.06);
+        animation: fadeUp 0.6s ease forwards;
+    }
+
+    .predicted-species {
+        font-family: 'Playfair Display', serif;
+        font-size: 2.4rem;
+        font-weight: 700;
+        color: var(--forest);
+        margin-bottom: 2rem;
+        text-transform: capitalize;
+        background: linear-gradient(45deg, var(--forest), var(--gold));
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    .confidence-ring {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        margin: 0 auto 2.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: #fff;
+        border: 6px solid var(--gold);
+        box-shadow: 0 10px 30px rgba(200, 141, 82, 0.2), inset 0 4px 10px rgba(0,0,0,0.05);
+        position: relative;
+    }
+
+    .confidence-ring::after {
+        content: '';
+        position: absolute;
+        top: -12px; left: -12px; right: -12px; bottom: -12px;
+        border: 1px dashed rgba(200, 141, 82, 0.5);
+        border-radius: 50%;
+        animation: spinSlow 15s linear infinite;
+    }
+
+    .confidence-value {
+        font-size: 2.4rem;
+        font-weight: 700;
+        color: var(--forest);
+        line-height: 1;
+        margin-bottom: 0.2rem;
+    }
+
+    .confidence-label {
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        color: #777;
+        font-weight: 600;
+    }
+
+    .matches-list {
+        text-align: left;
+        background: rgba(255,255,255,0.5);
+        padding: 1.5rem;
+        border-radius: 12px;
+        border: 1px solid rgba(0,0,0,0.03);
+    }
+
+    .matches-heading {
+        font-size: 0.95rem;
+        text-transform: uppercase;
+        color: var(--forest);
+        margin-bottom: 1.2rem;
+        font-weight: 700;
+        letter-spacing: 1px;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+
+    .matches-heading::before {
+        content: '';
+        display: inline-block;
+        width: 8px; height: 8px;
+        background: var(--gold);
+        border-radius: 50%;
+    }
+
+    .match-item {
+        margin-bottom: 1.2rem;
+    }
+
+    .match-item:last-child {
+        margin-bottom: 0;
+    }
+
+    .match-info {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 0.4rem;
+        font-size: 0.95rem;
+        font-weight: 600;
+        color: #222;
+    }
+
+    .progress-track {
+        height: 8px;
+        background: rgba(0,0,0,0.05);
+        border-radius: 4px;
+        overflow: hidden;
+        box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    .progress-fill {
+        height: 100%;
+        background: linear-gradient(90deg, #d4a373, var(--gold));
+        border-radius: 4px;
+        width: 0;
+        transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .progress-fill::after {
+        content: '';
+        position: absolute;
+        top: 0; left: 0; bottom: 0; right: 0;
+        background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+        transform: translateX(-100%);
+        animation: shimmer 2s infinite;
+    }
+
+    .audio-player {
+        width: 100%;
+        margin-top: 2rem;
+        border-radius: 8px;
+        height: 48px;
+        outline: none;
+    }
+
+    .loading-overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(244, 247, 244, 0.85);
+        backdrop-filter: blur(10px);
+        z-index: 9999;
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .loader {
+        width: 60px;
+        height: 60px;
+        border: 4px solid rgba(200, 141, 82, 0.2);
+        border-top-color: var(--gold);
+        border-radius: 50%;
+        animation: spin 1s infinite cubic-bezier(0.68, -0.55, 0.265, 1.55);
+    }
+
+    .loading-text {
+        margin-top: 1.5rem;
+        font-weight: 700;
+        letter-spacing: 3px;
+        color: var(--forest);
+        font-size: 1.1rem;
+        animation: pulse 1.5s infinite;
+    }
+
+    @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(30px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes spin {
+        to { transform: rotate(360deg); }
+    }
+
+    @keyframes spinSlow {
+        to { transform: rotate(360deg); }
+    }
+
+    @keyframes float {
+        0% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+        100% { transform: translateY(0px); }
+    }
+
+    @keyframes shimmer {
+        100% { transform: translateX(100%); }
+    }
+
+    @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.5; }
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="classification-page">
+    <div class="auth-card glass">
+        <h2 class="page-title">Bird Identifier AI</h2>
+        <p class="page-subtitle">Upload a bird call recording for instant AI analysis.</p>
+
+        <form action="{{ url_for('classification') }}" method="POST" enctype="multipart/form-data" id="uploadForm">
+            <div class="upload-dropzone" id="dropZone" tabindex="0">
+                <span class="upload-icon">🎵</span>
+                <h3 class="upload-text" id="uploadText">Drag & drop audio here</h3>
+                <p class="upload-hint">Supports WAV, MP3, FLAC (Max 10MB)</p>
+                <input type="file" name="file" id="fileInput" hidden accept=".wav,.mp3,.flac">
+                <div id="fileName"></div>
+            </div>
+
+            <button type="submit" class="btn-submit" id="submitBtn">
+                Analyze Recording
+            </button>
+        </form>
+
+        {% if results %}
+        <div class="results-wrapper">
+            <h3 class="predicted-species">{{ results.predicted_species }}</h3>
+
+            <div class="confidence-ring">
+                <span class="confidence-value">{{ results.confidence|round(1) }}%</span>
+                <span class="confidence-label">Match</span>
+            </div>
+
+            <div class="matches-list">
+                <h4 class="matches-heading">Top Similar Species</h4>
+                {% for species, prob in results.top_probabilities %}
+                <div class="match-item">
+                    <div class="match-info">
+                        <span>{{ species }}</span>
+                        <span>{{ prob }}%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" data-width="{{ prob }}%"></div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            {% if results.audio_url %}
+            <audio controls class="audio-player">
+                <source src="{{ results.audio_url }}">
+            </audio>
+            {% endif %}
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<div class="loading-overlay" id="loadingOverlay">
+    <div class="loader"></div>
+    <div class="loading-text">ANALYZING AUDIO...</div>
+</div>
+
+<script>
+    const dropZone = document.getElementById('dropZone');
+    const fileInput = document.getElementById('fileInput');
+    const fileName = document.getElementById('fileName');
+    const uploadText = document.getElementById('uploadText');
+    const form = document.getElementById('uploadForm');
+    const overlay = document.getElementById('loadingOverlay');
+
+    dropZone.addEventListener('click', () => fileInput.click());
+
+    dropZone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        dropZone.classList.add('dragover');
+    });
+
+    dropZone.addEventListener('dragleave', () => {
+        dropZone.classList.remove('dragover');
+    });
+
+    dropZone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dropZone.classList.remove('dragover');
+        if (e.dataTransfer.files.length) {
+            fileInput.files = e.dataTransfer.files;
+            updateFileDisplay();
+        }
+    });
+
+    fileInput.addEventListener('change', updateFileDisplay);
+
+    function updateFileDisplay() {
+        if (fileInput.files.length) {
+            fileName.textContent = fileInput.files[0].name;
+            uploadText.textContent = "File selected!";
+            dropZone.style.borderColor = "var(--primary)";
+        }
+    }
+
+    form.addEventListener('submit', (e) => {
+        if (!fileInput.files.length) {
+            e.preventDefault();
+            fileName.textContent = "Please select a file first.";
+            fileName.style.color = "#ef4444";
+            setTimeout(() => fileName.textContent = "", 3000);
+            return;
+        }
+        overlay.style.display = 'flex';
+    });
+
+    // Animate progress bars on load
+    window.addEventListener('DOMContentLoaded', () => {
+        setTimeout(() => {
+            document.querySelectorAll('.progress-fill').forEach(bar => {
+                bar.style.width = bar.getAttribute('data-width');
+            });
+        }, 100);
+    });
+</script>
+{% endblock %}
