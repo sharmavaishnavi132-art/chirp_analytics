@@ -409,7 +409,7 @@ BIRD_DETAILS = {
     'habitat': 'Gardens, parks, woodlands, and hedgerows.',
     'diet': 'Insects, earthworms, berries, and fruit.',
     'fun_fact': 'Blackbirds are famously bold and have adapted well to urban environments.',
-    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Common_Blackbird_male.jpg/800px-Common_Blackbird_male.jpg',
+    'image': '',
     'frequency': '2.0-7.5 kHz'
     },
     'bubo_flammeus': {
