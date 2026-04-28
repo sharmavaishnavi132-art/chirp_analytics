@@ -411,10 +411,186 @@ BIRD_DETAILS = {
     'fun_fact': 'Blackbirds are famously bold and have adapted well to urban environments.',
     'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Common_Blackbird_male.jpg/800px-Common_Blackbird_male.jpg',
     'frequency': '2.0-7.5 kHz'
+    },
+    'bubo_flammeus': {
+    'name': 'Short-eared Owl',
+    'scientific_name': 'Asio flammeus',
+    'tag': 'Grassland Owl',
+    'description': 'A medium-sized owl with mottled brown plumage, pale underparts, and striking yellow eyes. Often seen flying low over open fields during the day.',
+    'habitat': 'Grasslands, marshes, and open countryside.',
+    'diet': 'Small mammals, especially voles and mice.',
+    'fun_fact': 'Unlike most owls, it is often active during daylight hours.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Asio_flammeus_-short-eared_owl.jpg/800px-Asio_flammeus_-short-eared_owl.jpg',
+    'frequency': '0.5-2 kHz'
+},
+
+'parus_palustris': {
+    'name': 'Marsh Tit',
+    'scientific_name': 'Poecile palustris',
+    'tag': 'Woodland Bird',
+    'description': 'A small bird with a glossy black cap, pale cheeks, and soft brown body. Often confused with the Willow Tit.',
+    'habitat': 'Deciduous woodlands, parks, and gardens.',
+    'diet': 'Insects, seeds, and nuts.',
+    'fun_fact': 'It stores food in bark crevices to eat later.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Poecile_palustris_01.jpg/800px-Poecile_palustris_01.jpg',
+    'frequency': '3-6 kHz'
+},
+
+'acrocephalus_schoenobaenus': {
+    'name': 'Sedge Warbler',
+    'scientific_name': 'Acrocephalus schoenobaenus',
+    'tag': 'Wetland Songbird',
+    'description': 'A small brown bird with a distinctive pale eyebrow stripe and a chattering, varied song.',
+    'habitat': 'Reed beds, wetlands, and marshy areas.',
+    'diet': 'Insects and spiders.',
+    'fun_fact': 'Its song often includes mimicry of other bird species.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Acrocephalus_schoenobaenus.jpg/800px-Acrocephalus_schoenobaenus.jpg',
+    'frequency': '2-8 kHz'
+},
+
+'alauda_arvensis': {
+    'name': 'Eurasian Skylark',
+    'scientific_name': 'Alauda arvensis',
+    'tag': 'Farmland Bird',
+    'description': 'A brown-streaked bird known for its long, melodious song delivered in flight.',
+    'habitat': 'Open farmland, grasslands, and meadows.',
+    'diet': 'Seeds and insects.',
+    'fun_fact': 'It can sing continuously for several minutes while hovering high in the sky.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Alauda_arvensis.jpg/800px-Alauda_arvensis.jpg',
+    'frequency': '2-6 kHz'
+},
+
+'anthus_pratensis': {
+    'name': 'Meadow Pipit',
+    'scientific_name': 'Anthus pratensis',
+    'tag': 'Grassland Bird',
+    'description': 'A small, slender bird with streaked brown plumage and a thin bill.',
+    'habitat': 'Grasslands, moorlands, and open fields.',
+    'diet': 'Insects and small invertebrates.',
+    'fun_fact': 'Often performs a parachuting display flight during breeding.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Anthus_pratensis.jpg/800px-Anthus_pratensis.jpg',
+    'frequency': '3-7 kHz'
+},
+
+'anthus_trivialis': {
+    'name': 'Tree Pipit',
+    'scientific_name': 'Anthus trivialis',
+    'tag': 'Woodland Edge Bird',
+    'description': 'Similar to the Meadow Pipit but prefers trees and has a more musical song.',
+    'habitat': 'Open woodlands and forest edges.',
+    'diet': 'Insects and spiders.',
+    'fun_fact': 'Performs a distinctive song flight, gliding down with outstretched wings.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Anthus_trivialis.jpg/800px-Anthus_trivialis.jpg',
+    'frequency': '3-6 kHz'
+},
+
+'apus_apus': {
+    'name': 'Common Swift',
+    'scientific_name': 'Apus apus',
+    'tag': 'Aerial Bird',
+    'description': 'A fast-flying bird with long, curved wings and a streamlined body, spending most of its life in the air.',
+    'habitat': 'Urban areas, cliffs, and open skies.',
+    'diet': 'Flying insects.',
+    'fun_fact': 'It can stay airborne for months without landing.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Apus_apus.jpg/800px-Apus_apus.jpg',
+    'frequency': '2-10 kHz'
+},
+'calidris_alpina': {
+    'name': 'Dunlin',
+    'scientific_name': 'Calidris alpina',
+    'tag': 'Shorebird',
+    'description': 'A small wading bird with a slender bill and black belly patch during breeding season. Often seen in large flocks along coastlines.',
+    'habitat': 'Coastal mudflats, estuaries, and wetlands.',
+    'diet': 'Insects, crustaceans, and small mollusks.',
+    'fun_fact': 'Dunlins migrate long distances between Arctic breeding grounds and warmer wintering areas.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Calidris_alpina.jpg/800px-Calidris_alpina.jpg',
+    'frequency': '2-6 kHz'
+},
+
+'caprimulgus_europaeus': {
+    'name': 'European Nightjar',
+    'scientific_name': 'Caprimulgus europaeus',
+    'tag': 'Nocturnal Bird',
+    'description': 'A cryptically colored bird active at night, with long wings and a soft, churring call.',
+    'habitat': 'Open woodlands, heathlands, and scrub areas.',
+    'diet': 'Flying insects like moths and beetles.',
+    'fun_fact': 'It is often called a “goatsucker” due to old myths that it drank milk from goats.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Caprimulgus_europaeus.jpg/800px-Caprimulgus_europaeus.jpg',
+    'frequency': '1-3 kHz'
+},
+
+'certhia_familiaris': {
+    'name': 'Eurasian Treecreeper',
+    'scientific_name': 'Certhia familiaris',
+    'tag': 'Woodland Bird',
+    'description': 'A small, brown bird with a thin curved bill, often seen climbing tree trunks in search of insects.',
+    'habitat': 'Forests, woodlands, and parks.',
+    'diet': 'Insects and spiders found in tree bark.',
+    'fun_fact': 'It spirals up tree trunks and flies down to the base of another tree to start again.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Certhia_familiaris.jpg/800px-Certhia_familiaris.jpg',
+    'frequency': '4-8 kHz'
+},
+
+'chloris_chloris': {
+    'name': 'European Greenfinch',
+    'scientific_name': 'Chloris chloris',
+    'tag': 'Garden Bird',
+    'description': 'A stocky finch with greenish plumage and flashes of yellow on the wings and tail.',
+    'habitat': 'Gardens, hedgerows, and farmland.',
+    'diet': 'Seeds, berries, and occasionally insects.',
+    'fun_fact': 'Its wheezing song and twittering calls are commonly heard in gardens.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Chloris_chloris.jpg/800px-Chloris_chloris.jpg',
+    'frequency': '2-5 kHz'
+},
+
+'columba_livia': {
+    'name': 'Rock Pigeon',
+    'scientific_name': 'Columba livia',
+    'tag': 'Urban Bird',
+    'description': 'A familiar city bird with grey plumage, iridescent neck feathers, and strong homing ability.',
+    'habitat': 'Cities, cliffs, and urban structures.',
+    'diet': 'Seeds, grains, and human food scraps.',
+    'fun_fact': 'Rock pigeons were domesticated thousands of years ago and are excellent navigators.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Columba_livia.jpg/800px-Columba_livia.jpg',
+    'frequency': '0.5-2 kHz'
+},
+'delichon_urbicum': {
+    'name': 'Common House Martin',
+    'scientific_name': 'Delichon urbicum',
+    'tag': 'Aerial Bird',
+    'description': 'A small migratory bird with glossy blue-black upperparts and white underparts. Known for building mud nests under eaves of buildings.',
+    'habitat': 'Urban areas, cliffs, and open countryside.',
+    'diet': 'Flying insects.',
+    'fun_fact': 'They build cup-shaped nests using mud pellets and often nest in colonies.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Delichon_urbicum.jpg/800px-Delichon_urbicum.jpg',
+    'frequency': '3-7 kHz'
+},
+
+'emberiza_citrinella': {
+    'name': 'Yellowhammer',
+    'scientific_name': 'Emberiza citrinella',
+    'tag': 'Farmland Bird',
+    'description': 'A bright yellow bunting with brown streaks on its back. Males are especially vibrant during breeding season.',
+    'habitat': 'Farmland, hedgerows, and open countryside.',
+    'diet': 'Seeds and insects.',
+    'fun_fact': 'Its song is often described as sounding like “a little bit of bread and no cheese.”',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Emberiza_citrinella.jpg/800px-Emberiza_citrinella.jpg',
+    'frequency': '2-5 kHz'
+},
+'lagopus_lagopus': {
+    'name': 'Willow Ptarmigan',
+    'scientific_name': 'Lagopus lagopus',
+    'tag': 'Cold Region Bird',
+    'description': 'A medium-sized bird that changes plumage with the seasons—brown in summer and pure white in winter for camouflage in snow.',
+    'habitat': 'Arctic tundra, moorlands, and boreal forests.',
+    'diet': 'Buds, leaves, berries, and small insects.',
+    'fun_fact': 'Its feathered feet act like natural snowshoes, helping it walk on snow.',
+    'image': 'https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Lagopus_lagopus.jpg/800px-Lagopus_lagopus.jpg',
+    'frequency': '0.5-3 kHz'
 }
 
-
 }
+
 
 @app.route('/birds')
 def birds():
